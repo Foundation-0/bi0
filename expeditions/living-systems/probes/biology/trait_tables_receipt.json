@@ -1,0 +1,372 @@
+{
+ "payload": {
+  "data_sha256": {
+   "ANAGE": "e3ddb66e32e973a79932859ba53013e8f60d957c6ec01c6eb573e3ea3018d630",
+   "PANTH": "36e64314cae0394a966a63b949504d1975ac5c5629e05e36c1b139b3348f044a"
+  },
+  "part_a": {
+   "anage_rows": 4645,
+   "flagged_rows": [
+    {
+     "anage": "1088000",
+     "flag": "unit-shaped",
+     "pantheria": "229999999/100",
+     "ratio": "108800000/229999999",
+     "species": "Mesoplodon densirostris",
+     "trait": "mass",
+     "unit_shaped": true
+    },
+    {
+     "anage": "756/5",
+     "flag": "unit-shaped",
+     "pantheria": "72",
+     "ratio": "21/10",
+     "species": "Galerella sanguinea",
+     "trait": "longevity",
+     "unit_shaped": true
+    },
+    {
+     "anage": "510",
+     "flag": "unit-shaped",
+     "pantheria": "240",
+     "ratio": "17/8",
+     "species": "Grampus griseus",
+     "trait": "longevity",
+     "unit_shaped": true
+    },
+    {
+     "anage": "408/5",
+     "flag": "unit-shaped",
+     "pantheria": "36",
+     "ratio": "34/15",
+     "species": "Isoodon macrourus",
+     "trait": "longevity",
+     "unit_shaped": true
+    },
+    {
+     "anage": "168",
+     "flag": "unit-shaped",
+     "pantheria": "126/5",
+     "ratio": "20/3",
+     "species": "Lasiurus cinereus",
+     "trait": "longevity",
+     "unit_shaped": true
+    },
+    {
+     "anage": "126/5",
+     "flag": "unit-shaped",
+     "pantheria": "12",
+     "ratio": "21/10",
+     "species": "Myosorex varius",
+     "trait": "longevity",
+     "unit_shaped": true
+    },
+    {
+     "anage": "1218/5",
+     "flag": "unit-shaped",
+     "pantheria": "2724/25",
+     "ratio": "1015/454",
+     "species": "Naemorhedus caudatus",
+     "trait": "longevity",
+     "unit_shaped": true
+    },
+    {
+     "anage": "348/5",
+     "flag": "unit-shaped",
+     "pantheria": "31",
+     "ratio": "348/155",
+     "species": "Proechimys semispinosus",
+     "trait": "longevity",
+     "unit_shaped": true
+    },
+    {
+     "anage": "228",
+     "flag": "unit-shaped",
+     "pantheria": "108",
+     "ratio": "19/9",
+     "species": "Tamandua tetradactyla",
+     "trait": "longevity",
+     "unit_shaped": true
+    },
+    {
+     "anage": "828",
+     "flag": "unit-shaped",
+     "pantheria": "360",
+     "ratio": "23/10",
+     "species": "Trichechus manatus",
+     "trait": "longevity",
+     "unit_shaped": true
+    },
+    {
+     "anage": "103",
+     "flag": "unit-shaped",
+     "pantheria": "5689/25",
+     "ratio": "2575/5689",
+     "species": "Ursus arctos",
+     "trait": "gestation",
+     "unit_shaped": true
+    },
+    {
+     "anage": "121",
+     "flag": "unit-shaped",
+     "pantheria": "1149/20",
+     "ratio": "2420/1149",
+     "species": "Antidorcas marsupialis",
+     "trait": "weaning",
+     "unit_shaped": true
+    },
+    {
+     "anage": "315",
+     "flag": "unit-shaped",
+     "pantheria": "17202/25",
+     "ratio": "2625/5734",
+     "species": "Cercopithecus mitis",
+     "trait": "weaning",
+     "unit_shaped": true
+    },
+    {
+     "anage": "21",
+     "flag": "unit-shaped",
+     "pantheria": "232/5",
+     "ratio": "105/232",
+     "species": "Choloepus hoffmanni",
+     "trait": "weaning",
+     "unit_shaped": true
+    },
+    {
+     "anage": "187",
+     "flag": "unit-shaped",
+     "pantheria": "21311/50",
+     "ratio": "9350/21311",
+     "species": "Macropus rufogriseus",
+     "trait": "weaning",
+     "unit_shaped": true
+    },
+    {
+     "anage": "106",
+     "flag": "unit-shaped",
+     "pantheria": "2357/50",
+     "ratio": "5300/2357",
+     "species": "Moschus moschiferus",
+     "trait": "weaning",
+     "unit_shaped": true
+    },
+    {
+     "anage": "167",
+     "flag": "unit-shaped",
+     "pantheria": "36293/100",
+     "ratio": "16700/36293",
+     "species": "Ozotoceros bezoarticus",
+     "trait": "weaning",
+     "unit_shaped": true
+    }
+   ],
+   "pantheria_rows": 5416,
+   "predictions": {
+    "A1": {
+     "score": "hit",
+     "statement": "share of mass pairs flagged 2x lies in [1/200, 8/100]",
+     "value": "10/1253"
+    },
+    "A2": {
+     "score": "miss",
+     "statement": "at least 3 mass pairs flagged 10x",
+     "value": 0
+    },
+    "A3": {
+     "score": "hit",
+     "statement": "at least one unit-shaped pair in any trait",
+     "value": 17
+    },
+    "A4": {
+     "score": "hit",
+     "statement": "PanTHERIA longevity <= AnAge longevity in at least 70% of pairs",
+     "value": "598/717"
+    }
+   },
+   "shared_species": 1306,
+   "traits": {
+    "gestation": {
+     "flag_10x": 0,
+     "flag_2x": 5,
+     "identical": 76,
+     "pairs": 943,
+     "pantheria_at_most_anage": 458,
+     "unit_shaped": 1
+    },
+    "litter": {
+     "flag_10x": 0,
+     "flag_2x": 5,
+     "identical": 300,
+     "pairs": 1159,
+     "pantheria_at_most_anage": 747,
+     "unit_shaped": 0
+    },
+    "longevity": {
+     "flag_10x": 0,
+     "flag_2x": 42,
+     "identical": 88,
+     "pairs": 717,
+     "pantheria_at_most_anage": 598,
+     "unit_shaped": 9
+    },
+    "mass": {
+     "flag_10x": 0,
+     "flag_2x": 10,
+     "identical": 51,
+     "pairs": 1253,
+     "pantheria_at_most_anage": 685,
+     "unit_shaped": 1
+    },
+    "neonate": {
+     "flag_10x": 0,
+     "flag_2x": 4,
+     "identical": 136,
+     "pairs": 763,
+     "pantheria_at_most_anage": 545,
+     "unit_shaped": 0
+    },
+    "weaning": {
+     "flag_10x": 0,
+     "flag_2x": 25,
+     "identical": 28,
+     "pairs": 674,
+     "pantheria_at_most_anage": 435,
+     "unit_shaped": 6
+    }
+   }
+  },
+  "part_b": {
+   "by_order_descriptive": {
+    "Carnivora": {
+     "bracket": {
+      "S_at_lower": 14,
+      "S_at_upper": -10,
+      "found": true,
+      "lower": "77/100",
+      "midpoint": "31/40",
+      "upper": "39/50"
+     },
+     "species": 52
+    },
+    "Chiroptera": {
+     "bracket": {
+      "S_at_lower": 23,
+      "S_at_upper": -3,
+      "found": true,
+      "lower": "3/4",
+      "midpoint": "151/200",
+      "upper": "19/25"
+     },
+     "species": 33
+    },
+    "Rodentia": {
+     "bracket": {
+      "S_at_lower": 20,
+      "S_at_upper": -336,
+      "found": true,
+      "lower": "13/20",
+      "midpoint": "131/200",
+      "upper": "33/50"
+     },
+     "species": 155
+    }
+   },
+   "dev": {
+    "bracket": {
+     "S_at_lower": 185,
+     "S_at_upper": -663,
+     "found": true,
+     "lower": "7/10",
+     "midpoint": "141/200",
+     "upper": "71/100"
+    },
+    "species": 224
+   },
+   "level_per_test": "1/80",
+   "permutations": 1999,
+   "population": 422,
+   "predictions": {
+    "P-B1": {
+     "score": "partial",
+     "statement": "exponent above 2/3, rejected at 1/80"
+    },
+    "P-B2": {
+     "score": "hit",
+     "statement": "exponent below 3/4, rejected at 1/80"
+    },
+    "P-B3": {
+     "score": "hit",
+     "statement": "sealed bracket inside [0.68, 0.74]"
+    },
+    "P-B4": {
+     "score": "hit",
+     "statement": "lifetime energy per gram falls with mass, at 1/80"
+    },
+    "P-B5": {
+     "score": "hit",
+     "statement": "residuals higher at both ends of the mass range, at 1/80"
+    }
+   },
+   "sealed": {
+    "bracket": {
+     "S_at_lower": 688,
+     "S_at_upper": -32,
+     "found": true,
+     "lower": "69/100",
+     "midpoint": "139/200",
+     "upper": "7/10"
+    },
+    "species": 198
+   },
+   "tests": {
+    "B1": {
+     "S": 2256,
+     "exponent": "2/3",
+     "n": 198,
+     "p_value": "7/400",
+     "rejects": false
+    },
+    "B2": {
+     "S": -3698,
+     "exponent": "3/4",
+     "n": 198,
+     "p_value": "1/2000",
+     "rejects": true
+    },
+    "B3": {
+     "S": -2595,
+     "n": 164,
+     "p_value": "3/2000",
+     "rejects": true
+    },
+    "B4": {
+     "S": 5272,
+     "b_star": "141/200",
+     "n": 198,
+     "p_value": "1/2000",
+     "rejects": true
+    }
+   }
+  },
+  "plan_sha256": "a7231128f2adc1df0213299da6ac9787f3a631650b95ace62ace208e962c5b5d",
+  "selftest": {
+   "checks": {
+    "S_unchanged_by_units": true,
+    "bracket_recovers_planted_0.71": true,
+    "exact_three_quarters_S_negative_above": true,
+    "exact_three_quarters_S_positive_below": true,
+    "exact_three_quarters_gives_S_zero": true,
+    "false_alarms_at_true_exponent_at_most_18_of_200": true,
+    "kendall_fast_equals_slow_200_cases": true,
+    "power_against_two_thirds_at_least_45_of_50": true,
+    "unit_flag_examples": true,
+    "wrong_detector_is_caught": true
+   },
+   "false_alarms": 8,
+   "passed": true
+  },
+  "stage": "verdict"
+ },
+ "payload_sha256": "341895f36cc4fb6a67ff32065deff30c7ff757ba8d0c21038881a50aa600f6b8"
+}

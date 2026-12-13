@@ -1,0 +1,1741 @@
+{
+ "entries": {
+  "ANAGE": {
+   "bytes": 169150,
+   "file": "anage_dataset.zip",
+   "retrieved": "2026-12-13",
+   "sha256": "e3ddb66e32e973a79932859ba53013e8f60d957c6ec01c6eb573e3ea3018d630",
+   "terms": "AnAge (Human Ageing Genomic Resources); CC BY per the HAGR site",
+   "url": "https://genomics.senescence.info/species/dataset.zip"
+  },
+  "NCBI_GC": {
+   "bytes": 16444,
+   "file": "gc.prt",
+   "retrieved": "2026-12-13",
+   "sha256": "2aecbdd09ecc5e0d233c105090a593737298ef93d88f6bc0c1bef26df6051a04",
+   "terms": "NCBI genetic code tables; US Government work, public domain",
+   "url": "https://ftp.ncbi.nlm.nih.gov/entrez/misc/data/gc.prt"
+  },
+  "PANTH": {
+   "bytes": 2359096,
+   "file": "PanTHERIA_1-0_WR05_Aug2008.txt",
+   "retrieved": "2026-12-13",
+   "sha256": "36e64314cae0394a966a63b949504d1975ac5c5629e05e36c1b139b3348f044a",
+   "terms": "PanTHERIA 1.0, Jones et al. 2009, Ecological Archives E090-184",
+   "url": "https://esapubs.org/archive/ecol/E090/184/PanTHERIA_1-0_WR05_Aug2008.txt"
+  },
+  "WOL_INDEX": {
+   "bytes": 114254,
+   "file": "wol_network_info.csv",
+   "retrieved": "2026-12-13",
+   "sha256": "40d3fc719ecc3fd18e9c761b84d3cf50858488f44f4002fdc9739d1ebae1124f",
+   "terms": "Web of Life index (Bascompte lab); each network cites its original paper",
+   "url": "https://www.web-of-life.es/get_network_info.php"
+  },
+  "WOL_M_PL_001": {
+   "bytes": 43907,
+   "file": "wol/M_PL_001.json",
+   "retrieved": "2026-12-13",
+   "sha256": "93cd25de9a90065aaedeac4e0ce690f2d2cf6bf2fe9d0243d82b229ac724e0bf",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_001"
+  },
+  "WOL_M_PL_002": {
+   "bytes": 23928,
+   "file": "wol/M_PL_002.json",
+   "retrieved": "2026-12-13",
+   "sha256": "72a4dd71326680a8aeee490dc2ff6fe198f025956e8aab5ba44e85920b77942b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_002"
+  },
+  "WOL_M_PL_003": {
+   "bytes": 9651,
+   "file": "wol/M_PL_003.json",
+   "retrieved": "2026-12-13",
+   "sha256": "1643f26b5d37a8e749e4fde627ef8cd2ed6c3683bcecbd24e56da19410cf0467",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_003"
+  },
+  "WOL_M_PL_004": {
+   "bytes": 19668,
+   "file": "wol/M_PL_004.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c9efc7fff82d2298c839fe1362ccdd5463ae05034e8612e16995df2e2e690cf2",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_004"
+  },
+  "WOL_M_PL_005": {
+   "bytes": 109054,
+   "file": "wol/M_PL_005.json",
+   "retrieved": "2026-12-13",
+   "sha256": "d8ad2c87b82b870c5914bea1e42a7ab30d1a2abf041ce29f4a7c116ecd45de9c",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_005"
+  },
+  "WOL_M_PL_006": {
+   "bytes": 17485,
+   "file": "wol/M_PL_006.json",
+   "retrieved": "2026-12-13",
+   "sha256": "a152726cb993ecec70127bc45c07a0b64895136489ee4765bd2b647f98039ac3",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_006"
+  },
+  "WOL_M_PL_007": {
+   "bytes": 10068,
+   "file": "wol/M_PL_007.json",
+   "retrieved": "2026-12-13",
+   "sha256": "02b6d14b86adc42311cc6fffc221d8c80ac10a305c0b56c6ccc4220c606bebfc",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_007"
+  },
+  "WOL_M_PL_008": {
+   "bytes": 12709,
+   "file": "wol/M_PL_008.json",
+   "retrieved": "2026-12-13",
+   "sha256": "09281a6016ce09087c9bc5f98c5ee78ced9141e148b5dcd1a22d6894881a34fa",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_008"
+  },
+  "WOL_M_PL_009": {
+   "bytes": 28928,
+   "file": "wol/M_PL_009.json",
+   "retrieved": "2026-12-13",
+   "sha256": "95af56ee8da603241f0d62cbb9dff577bd999476fcf5c6121da0427af2bd926b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_009"
+  },
+  "WOL_M_PL_010": {
+   "bytes": 55075,
+   "file": "wol/M_PL_010.json",
+   "retrieved": "2026-12-13",
+   "sha256": "dee6576bd42f46acd8860e4e13c092c16b2fe19aa34d891e9c66ede76ab98e49",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_010"
+  },
+  "WOL_M_PL_011": {
+   "bytes": 6214,
+   "file": "wol/M_PL_011.json",
+   "retrieved": "2026-12-13",
+   "sha256": "64b54e129a15c0018dea1a421e6f6711e852d5f2ef36324ec9d2f06cf2ca3406",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_011"
+  },
+  "WOL_M_PL_012": {
+   "bytes": 17460,
+   "file": "wol/M_PL_012.json",
+   "retrieved": "2026-12-13",
+   "sha256": "ae6082e2d5021e816fbf8d081026e8a1bc22ca400084a20d58cacf54f88a8104",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_012"
+  },
+  "WOL_M_PL_013": {
+   "bytes": 13145,
+   "file": "wol/M_PL_013.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c9809303a6faf01f028b3d24654f521094adadb3d4ecd10ff03a50d7beb48637",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_013"
+  },
+  "WOL_M_PL_014": {
+   "bytes": 21676,
+   "file": "wol/M_PL_014.json",
+   "retrieved": "2026-12-13",
+   "sha256": "6db088f12cb470e14d6ad3c1e25dafea0c95b76f261fe90d01113a6f7277123e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_014"
+  },
+  "WOL_M_PL_015": {
+   "bytes": 350048,
+   "file": "wol/M_PL_015.json",
+   "retrieved": "2026-12-13",
+   "sha256": "ac935bfb26ced75687530ccca3fea5375de2b604bf59930b38745b9d53fe7b06",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_015"
+  },
+  "WOL_M_PL_016": {
+   "bytes": 48659,
+   "file": "wol/M_PL_016.json",
+   "retrieved": "2026-12-13",
+   "sha256": "6a0dd30d906405a6b33811017c6a3f684079f85c0e97082f5963e74d1c1ba603",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_016"
+  },
+  "WOL_M_PL_017": {
+   "bytes": 35831,
+   "file": "wol/M_PL_017.json",
+   "retrieved": "2026-12-13",
+   "sha256": "2dcc42c63a689e78d70c9fb6f828f8fcb8588e7e86a3ce3f25946c2d97c4500b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_017"
+  },
+  "WOL_M_PL_018": {
+   "bytes": 46246,
+   "file": "wol/M_PL_018.json",
+   "retrieved": "2026-12-13",
+   "sha256": "b81cb05dec58c47b05e7903866ec69c0fe4cbb90200b80f8a6c62795d25394e3",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_018"
+  },
+  "WOL_M_PL_019": {
+   "bytes": 32572,
+   "file": "wol/M_PL_019.json",
+   "retrieved": "2026-12-13",
+   "sha256": "19fce0585319faedef02975ff50b811f15c67489b9b2d141b1650b5f6f080452",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_019"
+  },
+  "WOL_M_PL_020": {
+   "bytes": 22786,
+   "file": "wol/M_PL_020.json",
+   "retrieved": "2026-12-13",
+   "sha256": "757a27debcb3ba7cc5dbb1a47f0b34940e5ead2a1f945ba37f2d7474978b94d4",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_020"
+  },
+  "WOL_M_PL_021": {
+   "bytes": 145899,
+   "file": "wol/M_PL_021.json",
+   "retrieved": "2026-12-13",
+   "sha256": "a92887752ec7ac361f2e82b14dc5a962f9713f6e43795a377706a76fc44875bf",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_021"
+  },
+  "WOL_M_PL_022": {
+   "bytes": 10097,
+   "file": "wol/M_PL_022.json",
+   "retrieved": "2026-12-13",
+   "sha256": "9d1d2bbeacb8e64b9b9ecc62da4d7033c13ccf7886dede934f218e1de83a0465",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_022"
+  },
+  "WOL_M_PL_023": {
+   "bytes": 15364,
+   "file": "wol/M_PL_023.json",
+   "retrieved": "2026-12-13",
+   "sha256": "7cea0adecf5d8ba1123d81f1aa26ee7ad4dc9e9373f15222754b7057d9f9cb66",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_023"
+  },
+  "WOL_M_PL_024": {
+   "bytes": 4578,
+   "file": "wol/M_PL_024.json",
+   "retrieved": "2026-12-13",
+   "sha256": "487ba46a39ad5772621c56725e95ae16d004f940c2e68e50443d679df7681284",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_024"
+  },
+  "WOL_M_PL_025": {
+   "bytes": 17321,
+   "file": "wol/M_PL_025.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3abec2bc660e7eca9248bcdfd67c93a8c790e54b198c59446829445ddb5cb3f7",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_025"
+  },
+  "WOL_M_PL_026": {
+   "bytes": 24179,
+   "file": "wol/M_PL_026.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3ace9aef50ca4e57d64ee123ef2d19f9c12c6eb0b1febed7843945e22e614b9e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_026"
+  },
+  "WOL_M_PL_027": {
+   "bytes": 14701,
+   "file": "wol/M_PL_027.json",
+   "retrieved": "2026-12-13",
+   "sha256": "230e638ed760afe1a6e2070a26d7264d36c0402291d10a1e0caf75ff141ad77b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_027"
+  },
+  "WOL_M_PL_028": {
+   "bytes": 45094,
+   "file": "wol/M_PL_028.json",
+   "retrieved": "2026-12-13",
+   "sha256": "77069977966867ee6e1f3677a78f648249f03ee6548e2dfc40f6c730b13bdc8b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_028"
+  },
+  "WOL_M_PL_029": {
+   "bytes": 42300,
+   "file": "wol/M_PL_029.json",
+   "retrieved": "2026-12-13",
+   "sha256": "a55e3296973c4b72cfffa9f4326bb61994ca86290bdc040caca94be9dbcd8423",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_029"
+  },
+  "WOL_M_PL_030": {
+   "bytes": 12989,
+   "file": "wol/M_PL_030.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c2664bf93e20f17117cec5561222e192c0391368329a99cd2c3708883cda9c35",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_030"
+  },
+  "WOL_M_PL_031": {
+   "bytes": 18679,
+   "file": "wol/M_PL_031.json",
+   "retrieved": "2026-12-13",
+   "sha256": "75dba9e690933a4c615a2499fb73adbc5ce2a0274f3918abfb1f3165a870867d",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_031"
+  },
+  "WOL_M_PL_032": {
+   "bytes": 7701,
+   "file": "wol/M_PL_032.json",
+   "retrieved": "2026-12-13",
+   "sha256": "ecba2db77efde7d201e820ce73afcaee13348e5cd1a498f190b2c4df72464368",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_032"
+  },
+  "WOL_M_PL_033": {
+   "bytes": 16784,
+   "file": "wol/M_PL_033.json",
+   "retrieved": "2026-12-13",
+   "sha256": "d1c9ddfee896ecd58a42afc8d03d4e3b1ef8d8ae602ffea932bbfcee32b38fa7",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_033"
+  },
+  "WOL_M_PL_034": {
+   "bytes": 38159,
+   "file": "wol/M_PL_034.json",
+   "retrieved": "2026-12-13",
+   "sha256": "622b2c1374407f62b3db9a5628b3551e0cf919a8716e70deb28db5d07b2351ea",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_034"
+  },
+  "WOL_M_PL_035": {
+   "bytes": 21273,
+   "file": "wol/M_PL_035.json",
+   "retrieved": "2026-12-13",
+   "sha256": "12528e41dfec13079b3e39ed77ccbbf15f83c7ee643647b1f1714f2ee0a19d5a",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_035"
+  },
+  "WOL_M_PL_036": {
+   "bytes": 3631,
+   "file": "wol/M_PL_036.json",
+   "retrieved": "2026-12-13",
+   "sha256": "0e5668895044145aecdbce5f3256cee05647dbe5c49a65569697c36568edf209",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_036"
+  },
+  "WOL_M_PL_037": {
+   "bytes": 8664,
+   "file": "wol/M_PL_037.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c08a11bd7aa6d0dbc8a5222e554598417189188e6fdcadd4dbb1086b1f80019e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_037"
+  },
+  "WOL_M_PL_038": {
+   "bytes": 9542,
+   "file": "wol/M_PL_038.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3b6930962e2b0caec50ef339780bbc301dab0aa9b32abb9b2177ad997751b1eb",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_038"
+  },
+  "WOL_M_PL_039": {
+   "bytes": 15859,
+   "file": "wol/M_PL_039.json",
+   "retrieved": "2026-12-13",
+   "sha256": "f53f3efcb3661eb8a6fd6c942a8f88e51a7007106389482f04f979ef3cffc366",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_039"
+  },
+  "WOL_M_PL_040": {
+   "bytes": 14372,
+   "file": "wol/M_PL_040.json",
+   "retrieved": "2026-12-13",
+   "sha256": "0d0a368e088cd1613fa775fc253d1deac32e55acdf779c2abdc76f95f9fdeb30",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_040"
+  },
+  "WOL_M_PL_041": {
+   "bytes": 17732,
+   "file": "wol/M_PL_041.json",
+   "retrieved": "2026-12-13",
+   "sha256": "30cfb6be186b105a9bfed736f9813b3b504c673152804fc912c09eb0da8752f0",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_041"
+  },
+  "WOL_M_PL_042": {
+   "bytes": 2935,
+   "file": "wol/M_PL_042.json",
+   "retrieved": "2026-12-13",
+   "sha256": "69a3c4332e08b44b85088db4e03e41af8c872493336325b3f78ac059c1891d20",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_042"
+  },
+  "WOL_M_PL_043": {
+   "bytes": 30043,
+   "file": "wol/M_PL_043.json",
+   "retrieved": "2026-12-13",
+   "sha256": "4a1a9299d0c4571ce24b4898fb1e84e0d902f22733cf5325dacc47dce698ce19",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_043"
+  },
+  "WOL_M_PL_044": {
+   "bytes": 139735,
+   "file": "wol/M_PL_044.json",
+   "retrieved": "2026-12-13",
+   "sha256": "836f6be2cde5d28bc5709132d1e5e0ce70295bd84b3766c2f2d9b50bb9728675",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_044"
+  },
+  "WOL_M_PL_045": {
+   "bytes": 7768,
+   "file": "wol/M_PL_045.json",
+   "retrieved": "2026-12-13",
+   "sha256": "cf76d81321bad639fa0a1c4ec0f513ec45181debb3af77cf31f616aaa5bee918",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_045"
+  },
+  "WOL_M_PL_046": {
+   "bytes": 34044,
+   "file": "wol/M_PL_046.json",
+   "retrieved": "2026-12-13",
+   "sha256": "b34ead3881295a6dd73722b1ed4f9617564e5dfcd6341226055f758b2288ec54",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_046"
+  },
+  "WOL_M_PL_047": {
+   "bytes": 49759,
+   "file": "wol/M_PL_047.json",
+   "retrieved": "2026-12-13",
+   "sha256": "5e8c2fde156ed4d157bb2e5a5573d9935d2a072972aeffe54899ed6628d955cf",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_047"
+  },
+  "WOL_M_PL_048": {
+   "bytes": 79137,
+   "file": "wol/M_PL_048.json",
+   "retrieved": "2026-12-13",
+   "sha256": "e3e944e62169d8826c162c824310f6a0ac661905883c1225258f068f1008328e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_048"
+  },
+  "WOL_M_PL_049": {
+   "bytes": 69730,
+   "file": "wol/M_PL_049.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3f477d64a10e32e71c16d7071e9b3a23c1f6c1e40eae229d8b21a5f35514c071",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_049"
+  },
+  "WOL_M_PL_050": {
+   "bytes": 10656,
+   "file": "wol/M_PL_050.json",
+   "retrieved": "2026-12-13",
+   "sha256": "9e5489bf062c215f8a8de49e31d0184f956089d6ca65413ad4641ed09948f696",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_050"
+  },
+  "WOL_M_PL_051": {
+   "bytes": 20042,
+   "file": "wol/M_PL_051.json",
+   "retrieved": "2026-12-13",
+   "sha256": "954fd67524c200aa1e29230de00e2d8d973548798a627bb17c6d1f1a08024acc",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_051"
+  },
+  "WOL_M_PL_052": {
+   "bytes": 10878,
+   "file": "wol/M_PL_052.json",
+   "retrieved": "2026-12-13",
+   "sha256": "087f6c81339c9994e536dc8f59188d2452965a121e81bd660d574dd11a98d1d6",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_052"
+  },
+  "WOL_M_PL_053": {
+   "bytes": 70400,
+   "file": "wol/M_PL_053.json",
+   "retrieved": "2026-12-13",
+   "sha256": "8b5f3450ef93955c7073a2fcb0bd20ef10509223949e12388fd82f7e3519bdb9",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_053"
+  },
+  "WOL_M_PL_054": {
+   "bytes": 93878,
+   "file": "wol/M_PL_054.json",
+   "retrieved": "2026-12-13",
+   "sha256": "6d4b11cea15a72a93ccd93894d689527819bbc5028a2163bb79591b1003f31b8",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_054"
+  },
+  "WOL_M_PL_055": {
+   "bytes": 52077,
+   "file": "wol/M_PL_055.json",
+   "retrieved": "2026-12-13",
+   "sha256": "50d51b72ab8855425c952a736450558a7f20c22fb473f2c1a02fd0b00e12e041",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_055"
+  },
+  "WOL_M_PL_056": {
+   "bytes": 107574,
+   "file": "wol/M_PL_056.json",
+   "retrieved": "2026-12-13",
+   "sha256": "453401d4d208325bc8e281acde2f424e30d50c44ea4e59e34a6016049f85157e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_056"
+  },
+  "WOL_M_PL_057": {
+   "bytes": 234822,
+   "file": "wol/M_PL_057.json",
+   "retrieved": "2026-12-13",
+   "sha256": "f22691f7117970283af5ec3053e42dd60a90d550b89d33fed241981fd1b8fcc0",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_057"
+  },
+  "WOL_M_PL_058": {
+   "bytes": 38706,
+   "file": "wol/M_PL_058.json",
+   "retrieved": "2026-12-13",
+   "sha256": "1a10152d2fc00f317433a43058c35986934db9bfa133416ef652f97de5e50cc6",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_058"
+  },
+  "WOL_M_PL_059": {
+   "bytes": 8679,
+   "file": "wol/M_PL_059.json",
+   "retrieved": "2026-12-13",
+   "sha256": "f66cc898fbf8170a61fdb3cde9c8d921df900fe0008ec9ce9cea40f982b8bc1e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_059"
+  },
+  "WOL_M_PL_060": {
+   "bytes": 36,
+   "file": "wol/M_PL_060.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3298e729b4c79f0de9d660c312e4ea7cbc67fc449f3c83ebc7a82b6bcf035367",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060"
+  },
+  "WOL_M_PL_060_01": {
+   "bytes": 11865,
+   "file": "wol/M_PL_060_01.json",
+   "retrieved": "2026-12-13",
+   "sha256": "7a965b3c424cb074b50641139e5f1ecf1c6ad3d3e52165a9db5d4b7535c9462f",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_01"
+  },
+  "WOL_M_PL_060_02": {
+   "bytes": 13234,
+   "file": "wol/M_PL_060_02.json",
+   "retrieved": "2026-12-13",
+   "sha256": "a5c45d551c2f13d149453dc1bdded358d939fc71271649dab90f76b843e01ce3",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_02"
+  },
+  "WOL_M_PL_060_03": {
+   "bytes": 16193,
+   "file": "wol/M_PL_060_03.json",
+   "retrieved": "2026-12-13",
+   "sha256": "100d3eafb24a18e49faa3c0ee483e0060625957e109eec9b677bc0acf3b2e1c3",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_03"
+  },
+  "WOL_M_PL_060_04": {
+   "bytes": 16563,
+   "file": "wol/M_PL_060_04.json",
+   "retrieved": "2026-12-13",
+   "sha256": "e4aeaf853c19f9146e049b472acc3e916b08c63a18011a9ad120bc5e368a0286",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_04"
+  },
+  "WOL_M_PL_060_05": {
+   "bytes": 18043,
+   "file": "wol/M_PL_060_05.json",
+   "retrieved": "2026-12-13",
+   "sha256": "1af535ef626b54d06503cc319135b3e456bef39c777ed1ed0936eada7a3e8f77",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_05"
+  },
+  "WOL_M_PL_060_06": {
+   "bytes": 11928,
+   "file": "wol/M_PL_060_06.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c10672b5657ae93373fd4a7f2210f2a01a15e5e16a73922de903afe598ce2968",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_06"
+  },
+  "WOL_M_PL_060_07": {
+   "bytes": 13356,
+   "file": "wol/M_PL_060_07.json",
+   "retrieved": "2026-12-13",
+   "sha256": "09fd5b222ac11c0e206a245f83b55049aadf43eebcfa9b5211d1ba416493cd2d",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_07"
+  },
+  "WOL_M_PL_060_08": {
+   "bytes": 8960,
+   "file": "wol/M_PL_060_08.json",
+   "retrieved": "2026-12-13",
+   "sha256": "8fb4f285e5f4e1fb648abaf62fbb96190a6bec7a397b876712a19f3c1e3bc4e5",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_08"
+  },
+  "WOL_M_PL_060_09": {
+   "bytes": 9654,
+   "file": "wol/M_PL_060_09.json",
+   "retrieved": "2026-12-13",
+   "sha256": "01135d9b5c9b052ca937599ef773aadcbfebdd4685e242243488e82f1929f313",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_09"
+  },
+  "WOL_M_PL_060_10": {
+   "bytes": 6376,
+   "file": "wol/M_PL_060_10.json",
+   "retrieved": "2026-12-13",
+   "sha256": "edfdd8566436ecca988795a19b18e69139a6a9458fd4dffe30a386e8d068a8b3",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_10"
+  },
+  "WOL_M_PL_060_11": {
+   "bytes": 5330,
+   "file": "wol/M_PL_060_11.json",
+   "retrieved": "2026-12-13",
+   "sha256": "1f20772e9447429e83260781e5dd97c36465d06e92f4f4f09392562fd2bd4fe2",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_11"
+  },
+  "WOL_M_PL_060_12": {
+   "bytes": 7348,
+   "file": "wol/M_PL_060_12.json",
+   "retrieved": "2026-12-13",
+   "sha256": "88a6b8d56e577eef6df8620bd8d7788fee596964ff4715e1031f9ca357d42d77",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_12"
+  },
+  "WOL_M_PL_060_13": {
+   "bytes": 5949,
+   "file": "wol/M_PL_060_13.json",
+   "retrieved": "2026-12-13",
+   "sha256": "143195f72c2381231b666db6e74c3d6b6eb4c0b2823fcb0ca1f47053d2ec3f0a",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_13"
+  },
+  "WOL_M_PL_060_14": {
+   "bytes": 12443,
+   "file": "wol/M_PL_060_14.json",
+   "retrieved": "2026-12-13",
+   "sha256": "e9ed9e4d6aa07547c060293cecaa83841b7a500080eec603280c0e351ee4bc57",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_14"
+  },
+  "WOL_M_PL_060_15": {
+   "bytes": 16290,
+   "file": "wol/M_PL_060_15.json",
+   "retrieved": "2026-12-13",
+   "sha256": "f893728a210a4f952f7ede244a9c00b31707f0c7ce59f1cee162604f1e6f1195",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_15"
+  },
+  "WOL_M_PL_060_16": {
+   "bytes": 14166,
+   "file": "wol/M_PL_060_16.json",
+   "retrieved": "2026-12-13",
+   "sha256": "51ff46fcd6e5f2d6aed91248a308dc3dac9d167a901300e7d438cf4fc7ec1884",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_16"
+  },
+  "WOL_M_PL_060_17": {
+   "bytes": 12442,
+   "file": "wol/M_PL_060_17.json",
+   "retrieved": "2026-12-13",
+   "sha256": "0a9f7bb7b4189590a1f54d7f38148b64e0ee60e2b66ec62acc9dbfdd1c9e364a",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_17"
+  },
+  "WOL_M_PL_060_18": {
+   "bytes": 9311,
+   "file": "wol/M_PL_060_18.json",
+   "retrieved": "2026-12-13",
+   "sha256": "ea68cbb155386e54d6d947d25fe6af686621110cb68068aca04ca8a80c6f1c36",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_18"
+  },
+  "WOL_M_PL_060_19": {
+   "bytes": 5176,
+   "file": "wol/M_PL_060_19.json",
+   "retrieved": "2026-12-13",
+   "sha256": "2206743bf0b835281d1094259fab5e38dbe8ef404f76414e722005a312cc8fdf",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_19"
+  },
+  "WOL_M_PL_060_20": {
+   "bytes": 4600,
+   "file": "wol/M_PL_060_20.json",
+   "retrieved": "2026-12-13",
+   "sha256": "38a921cae1c2d96640db32a1ce2d7f669876d3225ceed118edb2bf4aeda9d773",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_20"
+  },
+  "WOL_M_PL_060_21": {
+   "bytes": 3988,
+   "file": "wol/M_PL_060_21.json",
+   "retrieved": "2026-12-13",
+   "sha256": "99f54df69efb14514d1dd1d30a0275b1da031977f16d4c6b9aaf6a8674006d41",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_21"
+  },
+  "WOL_M_PL_060_22": {
+   "bytes": 7940,
+   "file": "wol/M_PL_060_22.json",
+   "retrieved": "2026-12-13",
+   "sha256": "6b78ecd62e37fefa0d6120d2463e2ad2f71ad10baf9628dcaed41c016f70bdac",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_22"
+  },
+  "WOL_M_PL_060_23": {
+   "bytes": 7063,
+   "file": "wol/M_PL_060_23.json",
+   "retrieved": "2026-12-13",
+   "sha256": "79ae01a2fac5c5c098b790d8a6a9838cba8eb214835ac941aa1c005cf34a0a2a",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_23"
+  },
+  "WOL_M_PL_060_24": {
+   "bytes": 5640,
+   "file": "wol/M_PL_060_24.json",
+   "retrieved": "2026-12-13",
+   "sha256": "2f3a2eeacabb57460503d2d417f7439266954f919051673d6e21c6783bd39ed7",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_060_24"
+  },
+  "WOL_M_PL_061": {
+   "bytes": 36,
+   "file": "wol/M_PL_061.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3298e729b4c79f0de9d660c312e4ea7cbc67fc449f3c83ebc7a82b6bcf035367",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061"
+  },
+  "WOL_M_PL_061_01": {
+   "bytes": 2162,
+   "file": "wol/M_PL_061_01.json",
+   "retrieved": "2026-12-13",
+   "sha256": "06c4acea443af030fb59b06a046a84d699b27b3a05bdb549e9d790114bb4c799",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_01"
+  },
+  "WOL_M_PL_061_02": {
+   "bytes": 3481,
+   "file": "wol/M_PL_061_02.json",
+   "retrieved": "2026-12-13",
+   "sha256": "491042eb60f635dfe899903676166bef6169b513f8249f28e853012759c82350",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_02"
+  },
+  "WOL_M_PL_061_03": {
+   "bytes": 3045,
+   "file": "wol/M_PL_061_03.json",
+   "retrieved": "2026-12-13",
+   "sha256": "8cff349d965aed44cc7cc63f20e899735150d6340e07072efdaacf275f869f92",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_03"
+  },
+  "WOL_M_PL_061_04": {
+   "bytes": 3719,
+   "file": "wol/M_PL_061_04.json",
+   "retrieved": "2026-12-13",
+   "sha256": "4951450d07567a5286111ffb74dc641cc4406201aff5ec3ba9d3f6b50686821a",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_04"
+  },
+  "WOL_M_PL_061_05": {
+   "bytes": 6529,
+   "file": "wol/M_PL_061_05.json",
+   "retrieved": "2026-12-13",
+   "sha256": "192a852d419e929cbc5a1f9e199931fc5560348a86f0ea924ee04a6214128be6",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_05"
+  },
+  "WOL_M_PL_061_06": {
+   "bytes": 7361,
+   "file": "wol/M_PL_061_06.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c2b31bac81a4268825be364a8e6f27a33df5924ac3ea9d96f73a761d650be0d1",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_06"
+  },
+  "WOL_M_PL_061_07": {
+   "bytes": 7899,
+   "file": "wol/M_PL_061_07.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c5c091d807517497a0980016ed7c3a754c59f519d5ceebcfe9fac6ca824e71d3",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_07"
+  },
+  "WOL_M_PL_061_08": {
+   "bytes": 4550,
+   "file": "wol/M_PL_061_08.json",
+   "retrieved": "2026-12-13",
+   "sha256": "dcf8fbca51a6d16297d373d70a7b5f87d0e36f8547a1d77fc947a48adac5e4d1",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_08"
+  },
+  "WOL_M_PL_061_09": {
+   "bytes": 1907,
+   "file": "wol/M_PL_061_09.json",
+   "retrieved": "2026-12-13",
+   "sha256": "868195d50e85e7630459f43082cf52ad2a5d3e501f2f8f15068caae25cc3b89d",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_09"
+  },
+  "WOL_M_PL_061_10": {
+   "bytes": 2576,
+   "file": "wol/M_PL_061_10.json",
+   "retrieved": "2026-12-13",
+   "sha256": "9dafe2428e1597e8a4b1baa16639f83f6be35e01f805b41bf726e8ebac1906f7",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_10"
+  },
+  "WOL_M_PL_061_11": {
+   "bytes": 2164,
+   "file": "wol/M_PL_061_11.json",
+   "retrieved": "2026-12-13",
+   "sha256": "0b369776b76fd18dece54b215ec16e1de0ba2fe9dbfbdef5a2336e7ca8f2830a",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_11"
+  },
+  "WOL_M_PL_061_12": {
+   "bytes": 3024,
+   "file": "wol/M_PL_061_12.json",
+   "retrieved": "2026-12-13",
+   "sha256": "84c0fa333b022f267bec997e101e4f14bc6a23df7774471bc86739769db891f0",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_12"
+  },
+  "WOL_M_PL_061_13": {
+   "bytes": 5075,
+   "file": "wol/M_PL_061_13.json",
+   "retrieved": "2026-12-13",
+   "sha256": "d00dc2ab7f746a632777fc9007974f921b528be385d839b2a2e91855345b2b0b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_13"
+  },
+  "WOL_M_PL_061_14": {
+   "bytes": 2312,
+   "file": "wol/M_PL_061_14.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c80b9076d743218aeeda6759d2a60bf7dae7d64fb35091179b5976d92b9a3990",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_14"
+  },
+  "WOL_M_PL_061_15": {
+   "bytes": 4279,
+   "file": "wol/M_PL_061_15.json",
+   "retrieved": "2026-12-13",
+   "sha256": "06744b49bc62e9ba5d4af82e9d8573c1c8130457784cd4354778affa9b3ae876",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_15"
+  },
+  "WOL_M_PL_061_16": {
+   "bytes": 5271,
+   "file": "wol/M_PL_061_16.json",
+   "retrieved": "2026-12-13",
+   "sha256": "990757aa152def4c79a8eb107c1bc681d7e3009249c4f8e57898732431f3b3d1",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_16"
+  },
+  "WOL_M_PL_061_17": {
+   "bytes": 2423,
+   "file": "wol/M_PL_061_17.json",
+   "retrieved": "2026-12-13",
+   "sha256": "935d282bf44eaeb33dee9d392bf1a491ecebafd12171067ddc8827ebcb5ba604",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_17"
+  },
+  "WOL_M_PL_061_18": {
+   "bytes": 4375,
+   "file": "wol/M_PL_061_18.json",
+   "retrieved": "2026-12-13",
+   "sha256": "4f52001aa4193d1e992fc6626c02cae25bcbc36ead463b59cf26704e8d0ed401",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_18"
+  },
+  "WOL_M_PL_061_19": {
+   "bytes": 5528,
+   "file": "wol/M_PL_061_19.json",
+   "retrieved": "2026-12-13",
+   "sha256": "57f760b0fc0f85f819b358eca3b2ae039400b545c01799e587511861ae8c3274",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_19"
+  },
+  "WOL_M_PL_061_20": {
+   "bytes": 3112,
+   "file": "wol/M_PL_061_20.json",
+   "retrieved": "2026-12-13",
+   "sha256": "37c0d2dcb42ba4ec01c29ce45c8de3997f74e88d12caf597dadc1119548db58f",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_20"
+  },
+  "WOL_M_PL_061_21": {
+   "bytes": 5479,
+   "file": "wol/M_PL_061_21.json",
+   "retrieved": "2026-12-13",
+   "sha256": "31f8a64b89071145a74905c26206ef58fac216b5a52361e6d0028547f39cfd08",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_21"
+  },
+  "WOL_M_PL_061_22": {
+   "bytes": 3551,
+   "file": "wol/M_PL_061_22.json",
+   "retrieved": "2026-12-13",
+   "sha256": "26c2744be0b8210991e0c0be8c770400920318aaa767de4f53ae81466fd63ce1",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_22"
+  },
+  "WOL_M_PL_061_23": {
+   "bytes": 5731,
+   "file": "wol/M_PL_061_23.json",
+   "retrieved": "2026-12-13",
+   "sha256": "e5e81cb8ef46d9ab381c305b0663345e9c4eb843f3ffaba3957f873e4e6c0d99",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_23"
+  },
+  "WOL_M_PL_061_24": {
+   "bytes": 5780,
+   "file": "wol/M_PL_061_24.json",
+   "retrieved": "2026-12-13",
+   "sha256": "04c6ed89a3d24ae9880d642c59a3c2c765265761d4edd19db078935ddfa37fc0",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_24"
+  },
+  "WOL_M_PL_061_25": {
+   "bytes": 2553,
+   "file": "wol/M_PL_061_25.json",
+   "retrieved": "2026-12-13",
+   "sha256": "afdc75fe6f11ca5815ed40f90b7ea2fb5fcecf78536d5a896d598ec6a8ea168b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_25"
+  },
+  "WOL_M_PL_061_26": {
+   "bytes": 3474,
+   "file": "wol/M_PL_061_26.json",
+   "retrieved": "2026-12-13",
+   "sha256": "443dde60e671f82a557f00f93fb58ebc539ebf9b0d61aae6d67b3f491cafb0c4",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_26"
+  },
+  "WOL_M_PL_061_27": {
+   "bytes": 2560,
+   "file": "wol/M_PL_061_27.json",
+   "retrieved": "2026-12-13",
+   "sha256": "cb517c7f2146f9c0723e77738d93d490ff0f58823f189b22621a06b5199fa9c4",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_27"
+  },
+  "WOL_M_PL_061_28": {
+   "bytes": 4555,
+   "file": "wol/M_PL_061_28.json",
+   "retrieved": "2026-12-13",
+   "sha256": "7efe031868ad6c6e3336810c05525610f2a74410318653a0b3b421996ec027cd",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_28"
+  },
+  "WOL_M_PL_061_29": {
+   "bytes": 4865,
+   "file": "wol/M_PL_061_29.json",
+   "retrieved": "2026-12-13",
+   "sha256": "d2cedf8ece2d784724aa45132cc7f1167e6ab05c3b464ff99976cf7e93be9da0",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_29"
+  },
+  "WOL_M_PL_061_30": {
+   "bytes": 3810,
+   "file": "wol/M_PL_061_30.json",
+   "retrieved": "2026-12-13",
+   "sha256": "b160dcc80903a30db6abaa0166fd79bb1a3ed615dffd66c88f20058b7b9449ff",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_30"
+  },
+  "WOL_M_PL_061_31": {
+   "bytes": 4508,
+   "file": "wol/M_PL_061_31.json",
+   "retrieved": "2026-12-13",
+   "sha256": "4ed73a0ba0b15b8bd061a04d83119478296e3a01a1d54d7f61918846b0d732cf",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_31"
+  },
+  "WOL_M_PL_061_32": {
+   "bytes": 3586,
+   "file": "wol/M_PL_061_32.json",
+   "retrieved": "2026-12-13",
+   "sha256": "962b400c13c2bfb75e7d089f51383b78038df7c43709eafdfc27e156366155d9",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_32"
+  },
+  "WOL_M_PL_061_33": {
+   "bytes": 729,
+   "file": "wol/M_PL_061_33.json",
+   "retrieved": "2026-12-13",
+   "sha256": "60ef5dc8c0f42b6ca50a1060caff2a61f8886b5b6657ad8069e39ebf35fb55d6",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_33"
+  },
+  "WOL_M_PL_061_34": {
+   "bytes": 1102,
+   "file": "wol/M_PL_061_34.json",
+   "retrieved": "2026-12-13",
+   "sha256": "9d41600d14d7c4d406370bc51cee34f1f86d3f35acd4faa5a8426c86ecc62f21",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_34"
+  },
+  "WOL_M_PL_061_35": {
+   "bytes": 2378,
+   "file": "wol/M_PL_061_35.json",
+   "retrieved": "2026-12-13",
+   "sha256": "b05419cc21af32c2887e3b6f9f6bf85e91bde56e5433eb0b037a2831f6cf45d9",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_35"
+  },
+  "WOL_M_PL_061_36": {
+   "bytes": 3941,
+   "file": "wol/M_PL_061_36.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c7831d628e604c6633e84f632087b53c29ca2c32e0332f82a4245d8eeec528ce",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_36"
+  },
+  "WOL_M_PL_061_37": {
+   "bytes": 5466,
+   "file": "wol/M_PL_061_37.json",
+   "retrieved": "2026-12-13",
+   "sha256": "5cfb38b10cb151175653988e87efff4eae26278d76054851135eafad2421cc37",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_37"
+  },
+  "WOL_M_PL_061_38": {
+   "bytes": 6290,
+   "file": "wol/M_PL_061_38.json",
+   "retrieved": "2026-12-13",
+   "sha256": "ceb07d64c755f3ee69448e5228b0ee70ad9494bb59ba32214fc1c84c2918c99e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_38"
+  },
+  "WOL_M_PL_061_39": {
+   "bytes": 5888,
+   "file": "wol/M_PL_061_39.json",
+   "retrieved": "2026-12-13",
+   "sha256": "2aa11a2cee2f81812d40305a5a5d0cdd25ba69c13301f997e77a268161ae4e04",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_39"
+  },
+  "WOL_M_PL_061_40": {
+   "bytes": 7357,
+   "file": "wol/M_PL_061_40.json",
+   "retrieved": "2026-12-13",
+   "sha256": "a676ae439884a5a5d897a8f21fdb153bcffbd8c5991dd3e2620c5939acccdf33",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_40"
+  },
+  "WOL_M_PL_061_41": {
+   "bytes": 1381,
+   "file": "wol/M_PL_061_41.json",
+   "retrieved": "2026-12-13",
+   "sha256": "4c0692a658a7078b1a3ac13189fe79bd334c4b05f29536b9de5a022142306523",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_41"
+  },
+  "WOL_M_PL_061_42": {
+   "bytes": 2010,
+   "file": "wol/M_PL_061_42.json",
+   "retrieved": "2026-12-13",
+   "sha256": "6cf08665af8d91454df6906188db424a23bf791bfd7f83e3af25f53da4047ad2",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_42"
+  },
+  "WOL_M_PL_061_43": {
+   "bytes": 3264,
+   "file": "wol/M_PL_061_43.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c157c98036077fff1b6bafdc9fda09e5269bb5cbc8f1e926b618b86c932b5032",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_43"
+  },
+  "WOL_M_PL_061_44": {
+   "bytes": 2889,
+   "file": "wol/M_PL_061_44.json",
+   "retrieved": "2026-12-13",
+   "sha256": "9112350fc0557373dab7a5998f7d6ee4c649873d4fd747c9b4410cf6296a9e0e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_44"
+  },
+  "WOL_M_PL_061_45": {
+   "bytes": 6380,
+   "file": "wol/M_PL_061_45.json",
+   "retrieved": "2026-12-13",
+   "sha256": "07c4600e91628673ea1798195d1b308b689a6ca2b606995eb9773b4ed0b958cd",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_45"
+  },
+  "WOL_M_PL_061_46": {
+   "bytes": 5649,
+   "file": "wol/M_PL_061_46.json",
+   "retrieved": "2026-12-13",
+   "sha256": "14b7fee98d4ac7d96e4ae76861eeb4b812968b42c6840e95c69dfddfbce08eb3",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_46"
+  },
+  "WOL_M_PL_061_47": {
+   "bytes": 7347,
+   "file": "wol/M_PL_061_47.json",
+   "retrieved": "2026-12-13",
+   "sha256": "96ae67976531da0ff789d3fcfab8448da6cc838acd1f0276f5a1d73c15d3e22d",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_47"
+  },
+  "WOL_M_PL_061_48": {
+   "bytes": 4012,
+   "file": "wol/M_PL_061_48.json",
+   "retrieved": "2026-12-13",
+   "sha256": "fb14da3fc16fc59f8a3127b9da101039f35301a5f5875c9f8eac277c65324fb9",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_061_48"
+  },
+  "WOL_M_PL_062": {
+   "bytes": 1815882,
+   "file": "wol/M_PL_062.json",
+   "retrieved": "2026-12-13",
+   "sha256": "5291eb9120d07bcabdf90112a078a3b0ccdef58dcd0cf3ce5e36ab338997a40f",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_062"
+  },
+  "WOL_M_PL_063": {
+   "bytes": 14963,
+   "file": "wol/M_PL_063.json",
+   "retrieved": "2026-12-13",
+   "sha256": "bc241c819298a646cac2bb004da90b5a6431e609cd0aebc4bf2d7a73dfa0466b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_063"
+  },
+  "WOL_M_PL_064": {
+   "bytes": 3862,
+   "file": "wol/M_PL_064.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3e3c2b3b593edc8e3a29b5987a45e722e13326299c454b988dc56e8e5d2f036d",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_064"
+  },
+  "WOL_M_PL_065": {
+   "bytes": 5320,
+   "file": "wol/M_PL_065.json",
+   "retrieved": "2026-12-13",
+   "sha256": "e45de5275938e5740e9a0d7314da831eb047245d2dbf498ba12d72391abe95d3",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_065"
+  },
+  "WOL_M_PL_066": {
+   "bytes": 9041,
+   "file": "wol/M_PL_066.json",
+   "retrieved": "2026-12-13",
+   "sha256": "f08e00cfb617690a0202dc5b9d423d6dd1a383f1619193f462605c42e6dbdffb",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_066"
+  },
+  "WOL_M_PL_067": {
+   "bytes": 7258,
+   "file": "wol/M_PL_067.json",
+   "retrieved": "2026-12-13",
+   "sha256": "ddb21a2ff998409ef8d599e6848f17762cfe5b6b8a0fec004ab098acf45a6985",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_067"
+  },
+  "WOL_M_PL_068": {
+   "bytes": 10158,
+   "file": "wol/M_PL_068.json",
+   "retrieved": "2026-12-13",
+   "sha256": "748a08bb44aad82372f156d9a639e4595d031c1835090197497a06ecf620730e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_068"
+  },
+  "WOL_M_PL_069": {
+   "bytes": 36,
+   "file": "wol/M_PL_069.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3298e729b4c79f0de9d660c312e4ea7cbc67fc449f3c83ebc7a82b6bcf035367",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_069"
+  },
+  "WOL_M_PL_069_01": {
+   "bytes": 3580,
+   "file": "wol/M_PL_069_01.json",
+   "retrieved": "2026-12-13",
+   "sha256": "aefdf5c74f7afec0a52597b26039338105976dc08229c4fd6f9694561440f519",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_069_01"
+  },
+  "WOL_M_PL_069_02": {
+   "bytes": 1984,
+   "file": "wol/M_PL_069_02.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c90d64ab5e97a1b5fdebfb9e2cd48130313b768143afe3017a2ecbe31672b472",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_069_02"
+  },
+  "WOL_M_PL_069_03": {
+   "bytes": 1864,
+   "file": "wol/M_PL_069_03.json",
+   "retrieved": "2026-12-13",
+   "sha256": "1307ab55660d20f8d236d96f4b0b070ea8c4d2d3aee3bc0c11908bee94a62fbc",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_069_03"
+  },
+  "WOL_M_PL_070": {
+   "bytes": 4872,
+   "file": "wol/M_PL_070.json",
+   "retrieved": "2026-12-13",
+   "sha256": "7e67cd5eae6f5a6fd6d9d230dfcc32a945b0e4995bb7a32e4347090e8690ca69",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_070"
+  },
+  "WOL_M_PL_071": {
+   "bytes": 10789,
+   "file": "wol/M_PL_071.json",
+   "retrieved": "2026-12-13",
+   "sha256": "167f3cb1a18d7c5a6873fa82fccfde76faa2a01c28edae9701fae9c9c562cc20",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_071"
+  },
+  "WOL_M_PL_072": {
+   "bytes": 36,
+   "file": "wol/M_PL_072.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3298e729b4c79f0de9d660c312e4ea7cbc67fc449f3c83ebc7a82b6bcf035367",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072"
+  },
+  "WOL_M_PL_072_01": {
+   "bytes": 23823,
+   "file": "wol/M_PL_072_01.json",
+   "retrieved": "2026-12-13",
+   "sha256": "63a507258408290e487dbc7049a712d6dcfc45442afe49dca26794fedfacd8e9",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_01"
+  },
+  "WOL_M_PL_072_02": {
+   "bytes": 21663,
+   "file": "wol/M_PL_072_02.json",
+   "retrieved": "2026-12-13",
+   "sha256": "299811181cb2751e32ca7a83e1e3646e0bebee6f3cd894aab0b24482bc97cadf",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_02"
+  },
+  "WOL_M_PL_072_03": {
+   "bytes": 30541,
+   "file": "wol/M_PL_072_03.json",
+   "retrieved": "2026-12-13",
+   "sha256": "33f0dc7dd9eeb4612e6f820204afe0c3959d90023b64595fea79fa55acb2a4c6",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_03"
+  },
+  "WOL_M_PL_072_04": {
+   "bytes": 24342,
+   "file": "wol/M_PL_072_04.json",
+   "retrieved": "2026-12-13",
+   "sha256": "476598a1a9d4d3ab8a8df51d03b974f14b42b71906e47e2ae81330ab41461573",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_04"
+  },
+  "WOL_M_PL_072_05": {
+   "bytes": 17554,
+   "file": "wol/M_PL_072_05.json",
+   "retrieved": "2026-12-13",
+   "sha256": "dc42e99ab5bc8e5e72a733a410f613490f28715382a3c88d7dea5773c542047f",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_05"
+  },
+  "WOL_M_PL_072_06": {
+   "bytes": 22215,
+   "file": "wol/M_PL_072_06.json",
+   "retrieved": "2026-12-13",
+   "sha256": "769d54c244a76e14baf11570b7891acae8bc789cd01c0214782829a9580b4006",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_06"
+  },
+  "WOL_M_PL_072_07": {
+   "bytes": 21815,
+   "file": "wol/M_PL_072_07.json",
+   "retrieved": "2026-12-13",
+   "sha256": "fca61746e2dd349e8e4bfe24941168cdcf8e6bfbbfe72d239969a8629757ed22",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_07"
+  },
+  "WOL_M_PL_072_08": {
+   "bytes": 24173,
+   "file": "wol/M_PL_072_08.json",
+   "retrieved": "2026-12-13",
+   "sha256": "241e1720c523c93429e8327a9c649243c4deeee5dc09340f62578daed6f1a6d2",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_08"
+  },
+  "WOL_M_PL_072_09": {
+   "bytes": 16704,
+   "file": "wol/M_PL_072_09.json",
+   "retrieved": "2026-12-13",
+   "sha256": "9253ebd9e9c6be349351b2eb9b0e75eefbc589fbe9d3b1e32134142d3f8783f7",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_09"
+  },
+  "WOL_M_PL_072_10": {
+   "bytes": 21174,
+   "file": "wol/M_PL_072_10.json",
+   "retrieved": "2026-12-13",
+   "sha256": "1f6824f987e70e785f26bcc035288864558761e81279edd328d19874b8c5544f",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_10"
+  },
+  "WOL_M_PL_072_11": {
+   "bytes": 30902,
+   "file": "wol/M_PL_072_11.json",
+   "retrieved": "2026-12-13",
+   "sha256": "f923ac2819e001285c8c10429f037abe24678152d9985c4359fe7601da127dfd",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_11"
+  },
+  "WOL_M_PL_072_12": {
+   "bytes": 29056,
+   "file": "wol/M_PL_072_12.json",
+   "retrieved": "2026-12-13",
+   "sha256": "f0664b3091b692a2268a69c39b92b950c2463605f7a24a2ce7f5e745df2dd2a5",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_072_12"
+  },
+  "WOL_M_PL_073": {
+   "bytes": 18808,
+   "file": "wol/M_PL_073.json",
+   "retrieved": "2026-12-13",
+   "sha256": "534aa9da1ff37725d3be631569b084d03e6967ff727c8b4928a60a5150109e88",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_073"
+  },
+  "WOL_M_PL_074": {
+   "bytes": 36,
+   "file": "wol/M_PL_074.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3298e729b4c79f0de9d660c312e4ea7cbc67fc449f3c83ebc7a82b6bcf035367",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074"
+  },
+  "WOL_M_PL_074_01": {
+   "bytes": 24187,
+   "file": "wol/M_PL_074_01.json",
+   "retrieved": "2026-12-13",
+   "sha256": "296c01d139fa4994a4efb8305e209350b2fcd28ed070470fd68572f06fe56db9",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_01"
+  },
+  "WOL_M_PL_074_02": {
+   "bytes": 24530,
+   "file": "wol/M_PL_074_02.json",
+   "retrieved": "2026-12-13",
+   "sha256": "211c5034dacddaaae1149b32fa8ca3619da7a65039f5fab266c5f7944cbcf95e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_02"
+  },
+  "WOL_M_PL_074_03": {
+   "bytes": 33381,
+   "file": "wol/M_PL_074_03.json",
+   "retrieved": "2026-12-13",
+   "sha256": "521fa1a49ccc11090330e1c23dd6358188c7200fc7dfde6ef6bd5ea4e0c6d977",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_03"
+  },
+  "WOL_M_PL_074_04": {
+   "bytes": 22989,
+   "file": "wol/M_PL_074_04.json",
+   "retrieved": "2026-12-13",
+   "sha256": "5475ac7386b059e73adf00744d9342e5cf06137d3d45ba7ccc0cf184ddb5aed0",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_04"
+  },
+  "WOL_M_PL_074_05": {
+   "bytes": 12711,
+   "file": "wol/M_PL_074_05.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c624a1022aec2c85d7e83340ec80ff260f33aa41543c0be6df648c98673ca50b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_05"
+  },
+  "WOL_M_PL_074_06": {
+   "bytes": 10934,
+   "file": "wol/M_PL_074_06.json",
+   "retrieved": "2026-12-13",
+   "sha256": "204f9f2e8b8bd992e73258b5618c0a22eaf43778e66967fb8103d20e7e93eaaa",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_06"
+  },
+  "WOL_M_PL_074_07": {
+   "bytes": 8185,
+   "file": "wol/M_PL_074_07.json",
+   "retrieved": "2026-12-13",
+   "sha256": "ac18b2fdea444699dfb48495f9f29ded7b524df2c82a6b199cb9051ae27e07c7",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_07"
+  },
+  "WOL_M_PL_074_08": {
+   "bytes": 12064,
+   "file": "wol/M_PL_074_08.json",
+   "retrieved": "2026-12-13",
+   "sha256": "e82a2c48ce93d42865a4bdc91209769a893ed21e0c1dd92e473f69e46b105391",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_08"
+  },
+  "WOL_M_PL_074_09": {
+   "bytes": 11631,
+   "file": "wol/M_PL_074_09.json",
+   "retrieved": "2026-12-13",
+   "sha256": "07ec4699c1ce9eaa54599219f472f861b19983af1dcc2b01abd2818c2d634e26",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_09"
+  },
+  "WOL_M_PL_074_10": {
+   "bytes": 10018,
+   "file": "wol/M_PL_074_10.json",
+   "retrieved": "2026-12-13",
+   "sha256": "285229457edb38466bc98bace1617b1b1dcf54554698157ad439455e86b93972",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_10"
+  },
+  "WOL_M_PL_074_11": {
+   "bytes": 14989,
+   "file": "wol/M_PL_074_11.json",
+   "retrieved": "2026-12-13",
+   "sha256": "46a5fb06bf8d1730010fe1e83516af879fce91d763dd691dcae40779e73e0885",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_11"
+  },
+  "WOL_M_PL_074_12": {
+   "bytes": 5614,
+   "file": "wol/M_PL_074_12.json",
+   "retrieved": "2026-12-13",
+   "sha256": "4644ef94eea7f2f2ffc762400f68b9f8183b92cfb61f62fb3db5c4e4f3234087",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_12"
+  },
+  "WOL_M_PL_074_13": {
+   "bytes": 9784,
+   "file": "wol/M_PL_074_13.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3ed043f47c1b0d81957e2239e1ff3b46d000103e2bce679dec0681863094c01e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_13"
+  },
+  "WOL_M_PL_074_14": {
+   "bytes": 6085,
+   "file": "wol/M_PL_074_14.json",
+   "retrieved": "2026-12-13",
+   "sha256": "d97251a2df733b98cb33db5ce0903d0b69bf76be1f7583fa541d58e0017ca271",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_14"
+  },
+  "WOL_M_PL_074_15": {
+   "bytes": 4828,
+   "file": "wol/M_PL_074_15.json",
+   "retrieved": "2026-12-13",
+   "sha256": "925d111995bceba1d72bee426ad4df3e05556e35c5cb5e8337327b356513a53f",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_15"
+  },
+  "WOL_M_PL_074_16": {
+   "bytes": 11429,
+   "file": "wol/M_PL_074_16.json",
+   "retrieved": "2026-12-13",
+   "sha256": "11ab38712288d54f2af23dffea00306dd1f08bb7b0cb72cc721a6de1b92400c6",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_16"
+  },
+  "WOL_M_PL_074_17": {
+   "bytes": 9420,
+   "file": "wol/M_PL_074_17.json",
+   "retrieved": "2026-12-13",
+   "sha256": "94a22250a5881707575473b26ece7d20ab28ff9e3c052953d31dc19bd72ef627",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_17"
+  },
+  "WOL_M_PL_074_18": {
+   "bytes": 7491,
+   "file": "wol/M_PL_074_18.json",
+   "retrieved": "2026-12-13",
+   "sha256": "71ff182ccac2a2340c842a9f2b63175e7ff39062520c92bc7a5b64bbd3cfcb14",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_074_18"
+  },
+  "WOL_M_SD_001": {
+   "bytes": 5842,
+   "file": "wol/M_SD_001.json",
+   "retrieved": "2026-12-13",
+   "sha256": "745b748e91f0662d2345810215cf0908ced0426f099b2cc8dc08de9b4d7d6ab6",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_001"
+  },
+  "WOL_M_SD_002": {
+   "bytes": 14183,
+   "file": "wol/M_SD_002.json",
+   "retrieved": "2026-12-13",
+   "sha256": "72416e320fdd3ca230df076634086fb42eb207a59368c01f72b9f988ba6fa361",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_002"
+  },
+  "WOL_M_SD_003": {
+   "bytes": 8299,
+   "file": "wol/M_SD_003.json",
+   "retrieved": "2026-12-13",
+   "sha256": "f1c2d5a698980746690ac596b5ef64aa3f9e6644e246e766f08912f7b973b0a5",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_003"
+  },
+  "WOL_M_SD_004": {
+   "bytes": 11623,
+   "file": "wol/M_SD_004.json",
+   "retrieved": "2026-12-13",
+   "sha256": "b9dc3b599169677ba4e5c1ac3fb6cb3c6977c9cb0a030a995336b2d0c00d6ad3",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_004"
+  },
+  "WOL_M_SD_005": {
+   "bytes": 5876,
+   "file": "wol/M_SD_005.json",
+   "retrieved": "2026-12-13",
+   "sha256": "18a2f0586ef42ad7cb347295d1f70319e3b4bd0929ea5c3119e4a0a2eb46bab5",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_005"
+  },
+  "WOL_M_SD_006": {
+   "bytes": 6198,
+   "file": "wol/M_SD_006.json",
+   "retrieved": "2026-12-13",
+   "sha256": "73e2d5142552b56f606a5edf3dc062ae8c03d5489d809c089efd16535bec2285",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_006"
+  },
+  "WOL_M_SD_007": {
+   "bytes": 17372,
+   "file": "wol/M_SD_007.json",
+   "retrieved": "2026-12-13",
+   "sha256": "684265f15cd89cec830792a5e169b048447eb121fcab52f491469905fca4f56b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_007"
+  },
+  "WOL_M_SD_008": {
+   "bytes": 13310,
+   "file": "wol/M_SD_008.json",
+   "retrieved": "2026-12-13",
+   "sha256": "dc624401d95a80077398b8a123800045a26393c532cd481dfd56278f8e721548",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_008"
+  },
+  "WOL_M_SD_009": {
+   "bytes": 4476,
+   "file": "wol/M_SD_009.json",
+   "retrieved": "2026-12-13",
+   "sha256": "3a701e10cc1cfc44cc6a159eb23c6ad8a8869796e1961e18a2422b61249cb74f",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_009"
+  },
+  "WOL_M_SD_010": {
+   "bytes": 27380,
+   "file": "wol/M_SD_010.json",
+   "retrieved": "2026-12-13",
+   "sha256": "89bd10e283a25ea3be974cdb2bfb6bee44564b482a0bcc43da6643bd74cab447",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_010"
+  },
+  "WOL_M_SD_011": {
+   "bytes": 27438,
+   "file": "wol/M_SD_011.json",
+   "retrieved": "2026-12-13",
+   "sha256": "2f9487af90f8f2d72e87a9ce4eaf7e877c63a3fb89d75c1eb8da1a323e4ca513",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_011"
+  },
+  "WOL_M_SD_012": {
+   "bytes": 17184,
+   "file": "wol/M_SD_012.json",
+   "retrieved": "2026-12-13",
+   "sha256": "59f85a83b031fba8c1e48b4e97426a7f645a48e181867433ce08cc58bdf5a55d",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_012"
+  },
+  "WOL_M_SD_013": {
+   "bytes": 23463,
+   "file": "wol/M_SD_013.json",
+   "retrieved": "2026-12-13",
+   "sha256": "70ecd97e231f093563713de3fe2eedb84c4872ba770da72bfa7cf10c9250d7e5",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_013"
+  },
+  "WOL_M_SD_014": {
+   "bytes": 13922,
+   "file": "wol/M_SD_014.json",
+   "retrieved": "2026-12-13",
+   "sha256": "7fd95d5a39f2c534e2080c598928ff85bc2f43a0f3cfc47d8d7fa97e9f98746e",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_014"
+  },
+  "WOL_M_SD_015": {
+   "bytes": 10062,
+   "file": "wol/M_SD_015.json",
+   "retrieved": "2026-12-13",
+   "sha256": "b644ceb342bd7e7b3594a64eb84937061b51e7e71b20287e3c5666ab51f63c33",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_015"
+  },
+  "WOL_M_SD_016": {
+   "bytes": 58613,
+   "file": "wol/M_SD_016.json",
+   "retrieved": "2026-12-13",
+   "sha256": "f531d0c889a3cabfdcb57436d8a0c10a2082bf24fbc7490203ebf3dd1b363ddf",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_016"
+  },
+  "WOL_M_SD_017": {
+   "bytes": 8712,
+   "file": "wol/M_SD_017.json",
+   "retrieved": "2026-12-13",
+   "sha256": "10e7b5a682f870cf95ab23a92ea3bf33da11eee0ea6a4f88359ae3379cb180e7",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_017"
+  },
+  "WOL_M_SD_018": {
+   "bytes": 7976,
+   "file": "wol/M_SD_018.json",
+   "retrieved": "2026-12-13",
+   "sha256": "c975d3c9e8703016ae798995dcc0ccfe64d4da22d019205d7ff828e2c5191775",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_018"
+  },
+  "WOL_M_SD_019": {
+   "bytes": 80923,
+   "file": "wol/M_SD_019.json",
+   "retrieved": "2026-12-13",
+   "sha256": "64c7ae563e58258ef53fd602b023c02641fa28b022d047f4d1b4ce22d16fba42",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_019"
+  },
+  "WOL_M_SD_020": {
+   "bytes": 17176,
+   "file": "wol/M_SD_020.json",
+   "retrieved": "2026-12-13",
+   "sha256": "ad7e54667887fae80fedd3f4a962b78632279d75a67402471b5b750d4681cfef",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_020"
+  },
+  "WOL_M_SD_021": {
+   "bytes": 14668,
+   "file": "wol/M_SD_021.json",
+   "retrieved": "2026-12-13",
+   "sha256": "38b00e5bc0a1f9f7ec96806b1c8e3fe97773329414d5398ab2b1fee244b1f698",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_021"
+  },
+  "WOL_M_SD_022": {
+   "bytes": 133350,
+   "file": "wol/M_SD_022.json",
+   "retrieved": "2026-12-13",
+   "sha256": "7727c260424c68b71386708284d3d7c0517954eae0ba96e0468d0e1a6677c039",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_022"
+  },
+  "WOL_M_SD_023": {
+   "bytes": 4463,
+   "file": "wol/M_SD_023.json",
+   "retrieved": "2026-12-13",
+   "sha256": "29d4502031c949390cb28b4ba0c093c20796e0f547f1a699c3299a2b9f6277b4",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_023"
+  },
+  "WOL_M_SD_024": {
+   "bytes": 4618,
+   "file": "wol/M_SD_024.json",
+   "retrieved": "2026-12-13",
+   "sha256": "6b8d7b84ae24b7bb7281f0601e6141a1f1ff3e8ee8430cdd87c95327301a0546",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_024"
+  },
+  "WOL_M_SD_025": {
+   "bytes": 4912,
+   "file": "wol/M_SD_025.json",
+   "retrieved": "2026-12-13",
+   "sha256": "b7547324e35c7a2398766442a6afe812253d170d20493617eb91359064292dcc",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_025"
+  },
+  "WOL_M_SD_026": {
+   "bytes": 692,
+   "file": "wol/M_SD_026.json",
+   "retrieved": "2026-12-13",
+   "sha256": "abb38b44266e1089475f7f25414e3e75397107540362f82ec1e209f267e7fc48",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_026"
+  },
+  "WOL_M_SD_027": {
+   "bytes": 3496,
+   "file": "wol/M_SD_027.json",
+   "retrieved": "2026-12-13",
+   "sha256": "dacc61abb4477fe91a3908b06cfee65eaf0fe07b4d11828d73798b647cd40fe2",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_027"
+  },
+  "WOL_M_SD_028": {
+   "bytes": 2913,
+   "file": "wol/M_SD_028.json",
+   "retrieved": "2026-12-13",
+   "sha256": "4fb1620d13a0d06691d2d52528af199b9d6ab468e8ba134147a74d502f6a828d",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_028"
+  },
+  "WOL_M_SD_029": {
+   "bytes": 1157,
+   "file": "wol/M_SD_029.json",
+   "retrieved": "2026-12-13",
+   "sha256": "9614ed0a0ece2c1cd3835ffab3c4390eb18d44bf9586e1b6bb63a6e4b6178794",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_029"
+  },
+  "WOL_M_SD_030": {
+   "bytes": 1248,
+   "file": "wol/M_SD_030.json",
+   "retrieved": "2026-12-13",
+   "sha256": "2368ba4229a34b491a6ca609c496cc494547c69697fc903707ba10fed934cf5b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_030"
+  },
+  "WOL_M_SD_031": {
+   "bytes": 8803,
+   "file": "wol/M_SD_031.json",
+   "retrieved": "2026-12-13",
+   "sha256": "1126cf1a725950deb26938040b1adeebfa9a919f58fd249b659bb2a1daa314b2",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_031"
+  },
+  "WOL_M_SD_032": {
+   "bytes": 3855,
+   "file": "wol/M_SD_032.json",
+   "retrieved": "2026-12-13",
+   "sha256": "10212b81bafe5432476985a3ff05e44cb0a9baea3212747baf682652c5410657",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_032"
+  },
+  "WOL_M_SD_033": {
+   "bytes": 6367,
+   "file": "wol/M_SD_033.json",
+   "retrieved": "2026-12-13",
+   "sha256": "25c7f41cf7e8fe4772cbeb516badc58ca524bc85a46167e71d6b5122135eba5b",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_033"
+  },
+  "WOL_M_SD_034": {
+   "bytes": 50706,
+   "file": "wol/M_SD_034.json",
+   "retrieved": "2026-12-13",
+   "sha256": "46617f76e7b6be847761408f03b69c1c26cd393d7d1afa73ff793da5b74f5af2",
+   "terms": "Web of Life network; cite the original paper named in the index",
+   "url": "https://www.web-of-life.es/get_networks.php?network_name=M_SD_034"
+  }
+ },
+ "schema": "bi0.fetch_manifest.v1"
+}

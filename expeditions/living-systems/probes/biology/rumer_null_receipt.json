@@ -1,0 +1,79 @@
+{
+ "payload": {
+  "choices_cross_checked_box_by_box": 313,
+  "layer_0_all_choices_of_8_boxes": {
+   "choices": 12870,
+   "share": "347/715",
+   "share_same_twice": "124/2145",
+   "with_an_exchanging_relabelling": 6246,
+   "with_one_using_the_same_relabelling_twice": 744
+  },
+  "layer_1_nested_choices_only": {
+   "by_row_sizes": {
+    "2,2,2,2": {
+     "choices": 6,
+     "with_exchange": 6
+    },
+    "3,2,2,1": {
+     "choices": 288,
+     "with_exchange": 288
+    },
+    "3,3,1,1": {
+     "choices": 72,
+     "with_exchange": 72
+    },
+    "3,3,2,0": {
+     "choices": 144,
+     "with_exchange": 0
+    },
+    "4,2,1,1": {
+     "choices": 144,
+     "with_exchange": 0
+    },
+    "4,2,2,0": {
+     "choices": 72,
+     "with_exchange": 72
+    },
+    "4,3,1,0": {
+     "choices": 288,
+     "with_exchange": 288
+    },
+    "4,4,0,0": {
+     "choices": 6,
+     "with_exchange": 6
+    }
+   },
+   "choices": 1020,
+   "share": "61/85",
+   "share_same_twice": "5/17",
+   "with_an_exchanging_relabelling": 732,
+   "with_one_using_the_same_relabelling_twice": 300
+  },
+  "reading": "exhaustive count; oracle class exact",
+  "source": {
+   "file": "data/gc.prt",
+   "sha256": "2aecbdd09ecc5e0d233c105090a593737298ef93d88f6bc0c1bef26df6051a04"
+  },
+  "standard_code": {
+   "is_nested": true,
+   "relabellings_exchanging": 8,
+   "relabellings_fixing_the_set": 8,
+   "row_sizes": [
+    3,
+    3,
+    1,
+    1
+   ],
+   "same_relabelling_at_both_positions": [
+    "GACT"
+   ],
+   "second_bases_giving_a_fourfold_box_after_each_first_base": {
+    "A": "C",
+    "C": "TCG",
+    "G": "TCG",
+    "T": "C"
+   }
+  }
+ },
+ "payload_sha256": "251dd2d737c2d21aba9c6c0b535080ef890208c2eedd3a08fe495b3298cbbdaa"
+}

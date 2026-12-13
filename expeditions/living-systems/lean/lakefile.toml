@@ -1,0 +1,12 @@
+name = "LivingSystems"
+version = "0.1.0"
+defaultTargets = ["LifeIdentities", "GeneticCode", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "LifeIdentities"
+
+[[lean_lib]]
+name = "GeneticCode"
+
+[[lean_lib]]
+name = "VerifyAxioms"
