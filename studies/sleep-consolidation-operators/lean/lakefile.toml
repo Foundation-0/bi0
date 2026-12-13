@@ -1,0 +1,9 @@
+name = "sleep_consolidation"
+version = "1.0.0"
+defaultTargets = ["SleepConsolidation", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "SleepConsolidation"
+
+[[lean_lib]]
+name = "VerifyAxioms"

@@ -1,0 +1,6 @@
+.lake/
+__pycache__/
+*.pyc
+*.o
+sleep_consolidation_cert
+sleep_consolidation_cert_asan
