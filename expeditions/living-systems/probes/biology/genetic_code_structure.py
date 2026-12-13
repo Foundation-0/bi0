@@ -46,8 +46,11 @@ PERMS = tuple(itertools.permutations(range(4)))
 AMINO = "ACDEFGHIKLMNPQRSTVWY"
 STOP = "*"
 
-# Polar requirement (Woese et al. 1966), in tenths. Status: recalled from the
-# literature and checked against a second transcription (see the track README).
+# Polar requirement, the scale labelled "Woese et al. 1966", in tenths.
+# Status: source-checked against two later papers that tabulate it (Buhrman
+# et al. 2011, arXiv:0909.1442, Table 1; Geyer & Madany Mamlouk 2018, PeerJ
+# 6:e4825, Table 1). The 1966 paper itself was not read. The 1973 revision
+# (AAindex WOEC730101) differs for C, W and Y. See peer-web/PRIOR_ART.md.
 POLAR_TENTHS = {
     "A": 70, "R": 91, "N": 100, "D": 130, "C": 48, "Q": 86, "E": 125,
     "G": 79, "H": 84, "I": 49, "L": 49, "K": 101, "M": 53, "F": 50,

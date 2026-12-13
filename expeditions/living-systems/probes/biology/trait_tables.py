@@ -394,16 +394,15 @@ def selftest() -> dict:
     checks["exact_three_quarters_S_positive_below"] = s_at_exponent(b_vals, m_vals, Fraction(2, 3)) > 0
     checks["exact_three_quarters_S_negative_above"] = s_at_exponent(b_vals, m_vals, Fraction(4, 5)) < 0
     # 3. unit invariance: rescale B and M by arbitrary rationals
-    b2 = [v * Fraction(1000, 7) for v in b_vals]
     m2 = [v / Fraction(4535924, 10000) for v in m_vals]
     noisy_b = [v * Fraction(rng.randint(80, 125), 100) for v in b_vals]
     noisy_b2 = [v * Fraction(1000, 7) for v in noisy_b]
     checks["S_unchanged_by_units"] = all(
         s_at_exponent(noisy_b, m_vals, e) == s_at_exponent(noisy_b2, m2, e)
         for e in (Fraction(2, 3), Fraction(71, 100), Fraction(3, 4)))
-    del b2
     # 4. bracket recovers a planted exponent of 0.71 under multiplicative noise
-    m3 = [Fraction(rng.randint(5, 10 ** 6)) for _ in range(300)]
+    # 300 draws that are not used; kept so the random stream, and with it the receipt, do not change
+    _unused = [rng.randint(5, 10 ** 6) for _ in range(300)]
     # M^(0.71) is irrational; plant it through q-th powers: M = t^100, B = t^71 * noise
     t_vals = [Fraction(rng.randint(2, 40)) for _ in range(300)]
     m3 = [t ** 100 for t in t_vals]
