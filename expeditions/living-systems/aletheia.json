@@ -1,0 +1,58 @@
+{
+  "schema": "aletheia.workspace.v1",
+  "domain": "biology",
+  "created_date": "2026-12-13",
+  "roles": {
+    "portal-keeper": {
+      "write_scope": [
+        "cartography/"
+      ],
+      "continuous_loop": true
+    },
+    "biology-probe": {
+      "write_scope": [
+        "probes/biology/"
+      ],
+      "read_only": [
+        "cartography/",
+        "peer-web/"
+      ]
+    },
+    "synthesizer": {
+      "write_scope": [
+        "synthesis/"
+      ],
+      "read_only": [
+        "cartography/",
+        "probes/",
+        "peer-web/"
+      ]
+    },
+    "verifier": {
+      "write_scope": [
+        "verification/"
+      ],
+      "read_only": [
+        "cartography/",
+        "probes/",
+        "synthesis/",
+        "peer-web/"
+      ]
+    },
+    "peer-weaver": {
+      "write_scope": [
+        "peer-web/",
+        "manifests/"
+      ],
+      "read_only": [
+        "cartography/",
+        "verification/"
+      ]
+    }
+  },
+  "r4_modes": [
+    "-I -B",
+    "-I -O -B",
+    "-I -B -W error"
+  ]
+}

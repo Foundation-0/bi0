@@ -1,2 +1,5 @@
+# fetched data are pinned by manifest, never committed
+expeditions/*/data/
 __pycache__/
 *.pyc
+.lake/

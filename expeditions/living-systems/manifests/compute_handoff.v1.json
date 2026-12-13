@@ -1,0 +1,46 @@
+{
+  "schema": "aletheia.compute_handoff.v1",
+  "generated_by": "aletheia-cli",
+  "snapshot_date": "2026-12-13",
+  "source_repo": "local/living-systems",
+  "compute_tiers": {
+    "tier_1_cpu": {
+      "label": "Tier 1: Multi-Core Exact & Scientific CPU",
+      "hardware": "16-32 CPU cores, 32-64 GiB RAM",
+      "toolchain": [
+        "python3>=3.11",
+        "git"
+      ]
+    },
+    "tier_2_formal_heavy_exact": {
+      "label": "Tier 2: Heavy Exact Algebra & Machine-Checked Proof Assistants",
+      "hardware": "64+ CPU cores, 128-256 GiB RAM",
+      "toolchain": [
+        "python3>=3.11",
+        "lean4",
+        "lake",
+        "git"
+      ]
+    }
+  },
+  "waves": [
+    {
+      "wave_id": "Wave-2A",
+      "name": "Wave 2 Continuation (biology)",
+      "tasks": [
+        {
+          "id": "W2A-1",
+          "title": "Heavy exact verification follow-up for biology",
+          "compute_tier": "tier_1_cpu",
+          "target_repos": [
+            "local/living-systems"
+          ],
+          "bootstrap_command": "python3 -I -O -B -W error tests/run_all.py",
+          "hypothesis": "State the explicit falsifiable mathematical or scientific hypothesis to test in Wave 2.",
+          "oracle_class": "exact",
+          "falsification_gate": "Falsified if any clean-room exact check violates the claimed bound or fails R4/R5 parity."
+        }
+      ]
+    }
+  ]
+}
