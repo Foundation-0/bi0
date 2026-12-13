@@ -86,4 +86,19 @@ independently has chance 1/20, so the reader can see whether the count differs f
 
 ## Amendments
 
-None.
+**Amendment 1, 2026-12-13, made after calibration passed and before any statistic was computed on
+any network.** The first verdict run stopped while parsing: five names in the index (`M_PL_060`,
+`M_PL_061`, `M_PL_069`, `M_PL_072`, `M_PL_074`) are umbrella entries for multi-part studies, and the
+network endpoint answers them with the text `sql query result in an Empty set` instead of a link list.
+Their parts (`M_PL_060_01` and so on) are separate index names and are unaffected. The plan said:
+
+> All networks in the index snapshot whose name starts with `M_PL_` (plant-pollinator) or `M_SD_`
+> (plant-seed disperser).
+
+It now reads: all such names **whose endpoint returns a link list**; a name answered with the empty-set
+text has no links and is listed in the receipt under `names_with_no_data_upstream`. The aborted run is
+entry 2 of `verification/RUN_LEDGER.jsonl`. Nothing else changed.
+
+The same failure showed that many kept networks are parts of one study (24 parts of `M_PL_060`, 48 of
+`M_PL_061`). The plan already lists non-independence of networks as an assumption. The receipt adds one
+unplanned, descriptive count using the first kept network of each study prefix; it is not a prediction.

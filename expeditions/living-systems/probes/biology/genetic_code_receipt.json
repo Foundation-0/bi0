@@ -1,0 +1,3306 @@
+{
+ "payload": {
+  "natural_variants": {
+   "reassignments": {
+    "exact_chance_of_at_least_that_many_under_uniform_null": "49123327952016423/12907507911160000000000",
+    "expected_neighbour_hits_under_uniform_null": "463/76",
+    "layer_0_any_amino_acid": {
+     "all_units": {
+      "exact_p_value_sum_at_most_observed": "223050871552552574125393/3304322025256960000000000",
+      "null_mean": "65859/380",
+      "observed_sum_of_strictly_better": 136,
+      "smallest_attainable_p_value": "1/103260063289280000000000",
+      "units_used": 19
+     },
+     "null": "target uniform among the other amino acids; units independent",
+     "sense_codon_units": {
+      "exact_p_value_sum_at_most_observed": "1572603596/322687697779",
+      "null_mean": "1525/19",
+      "observed_sum_of_strictly_better": 38,
+      "smallest_attainable_p_value": "4/322687697779",
+      "units_used": 9
+     },
+     "stop_codon_units": {
+      "exact_p_value_sum_at_most_observed": "630728248961/1024000000000",
+      "null_mean": "1861/20",
+      "observed_sum_of_strictly_better": 98,
+      "smallest_attainable_p_value": "1/1280000000000",
+      "units_used": 10
+     }
+    },
+    "layer_1_neighbour_amino_acids_only": {
+     "all_units": {
+      "exact_p_value_sum_at_most_observed": "576235933411/1976051427840",
+      "null_mean": "85/2",
+      "observed_sum_of_strictly_better": 38,
+      "smallest_attainable_p_value": "1/5928154283520",
+      "units_used": 16
+     },
+     "null": "target uniform among amino acids one base change away; units independent",
+     "sense_codon_units": {
+      "exact_p_value_sum_at_most_observed": "4699/22680",
+      "null_mean": "15",
+      "observed_sum_of_strictly_better": 11,
+      "smallest_attainable_p_value": "1/45360",
+      "units_used": 6
+     },
+     "stop_codon_units": {
+      "exact_p_value_sum_at_most_observed": "1/2",
+      "null_mean": "55/2",
+      "observed_sum_of_strictly_better": 27,
+      "smallest_attainable_p_value": "1/130691232",
+      "units_used": 10
+     }
+    },
+    "units": [
+     {
+      "alternatives": 20,
+      "alternatives_strictly_better": 18,
+      "codons": [
+       "TAA",
+       "TAG"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": 6,
+      "neighbour_amino_acids": "EKLQSWY",
+      "reassigned_to": "E",
+      "standard": "*",
+      "tables": [
+       30,
+       31
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 20,
+      "alternatives_strictly_better": 13,
+      "codons": [
+       "TAG"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": 4,
+      "neighbour_amino_acids": "EKLQSWY",
+      "reassigned_to": "L",
+      "standard": "*",
+      "tables": [
+       16,
+       22
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 20,
+      "alternatives_strictly_better": 6,
+      "codons": [
+       "TAG"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": 1,
+      "neighbour_amino_acids": "EKLQSWY",
+      "reassigned_to": "Q",
+      "standard": "*",
+      "tables": [
+       6,
+       15,
+       27,
+       28
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 20,
+      "alternatives_strictly_better": 4,
+      "codons": [
+       "TAA"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": 1,
+      "neighbour_amino_acids": "EKLQSY",
+      "reassigned_to": "Q",
+      "standard": "*",
+      "tables": [
+       6,
+       27,
+       28
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 20,
+      "alternatives_strictly_better": 11,
+      "codons": [
+       "TAG"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": 3,
+      "neighbour_amino_acids": "EKLQSWY",
+      "reassigned_to": "W",
+      "standard": "*",
+      "tables": [
+       32
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 20,
+      "alternatives_strictly_better": 11,
+      "codons": [
+       "TAA"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": 3,
+      "neighbour_amino_acids": "EKLQSY",
+      "reassigned_to": "Y",
+      "standard": "*",
+      "tables": [
+       14,
+       29,
+       33
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 20,
+      "alternatives_strictly_better": 9,
+      "codons": [
+       "TAG"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": 2,
+      "neighbour_amino_acids": "EKLQSWY",
+      "reassigned_to": "Y",
+      "standard": "*",
+      "tables": [
+       29
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 20,
+      "alternatives_strictly_better": 13,
+      "codons": [
+       "TGA"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": 4,
+      "neighbour_amino_acids": "CGLRSW",
+      "reassigned_to": "C",
+      "standard": "*",
+      "tables": [
+       10
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 20,
+      "alternatives_strictly_better": 5,
+      "codons": [
+       "TGA"
+      ],
+      "lowers_cost_vs_standard": true,
+      "neighbour_alternatives_strictly_better": 1,
+      "neighbour_amino_acids": "CGLRSW",
+      "reassigned_to": "G",
+      "standard": "*",
+      "tables": [
+       25
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 20,
+      "alternatives_strictly_better": 8,
+      "codons": [
+       "TGA"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": 2,
+      "neighbour_amino_acids": "CGLRSW",
+      "reassigned_to": "W",
+      "standard": "*",
+      "tables": [
+       2,
+       3,
+       4,
+       5,
+       9,
+       13,
+       14,
+       21,
+       24,
+       27,
+       28,
+       31,
+       33
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 19,
+      "alternatives_strictly_better": 6,
+      "codons": [
+       "CTG"
+      ],
+      "lowers_cost_vs_standard": true,
+      "neighbour_alternatives_strictly_better": null,
+      "neighbour_amino_acids": "MPQRV",
+      "reassigned_to": "A",
+      "standard": "L",
+      "tables": [
+       26
+      ],
+      "target_is_neighbour_amino_acid": false
+     },
+     {
+      "alternatives": 19,
+      "alternatives_strictly_better": 10,
+      "codons": [
+       "CTG"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": null,
+      "neighbour_amino_acids": "MPQRV",
+      "reassigned_to": "S",
+      "standard": "L",
+      "tables": [
+       12
+      ],
+      "target_is_neighbour_amino_acid": false
+     },
+     {
+      "alternatives": 19,
+      "alternatives_strictly_better": 0,
+      "codons": [
+       "CTT",
+       "CTC",
+       "CTA",
+       "CTG"
+      ],
+      "lowers_cost_vs_standard": true,
+      "neighbour_alternatives_strictly_better": null,
+      "neighbour_amino_acids": "FHIMPQRV",
+      "reassigned_to": "T",
+      "standard": "L",
+      "tables": [
+       3
+      ],
+      "target_is_neighbour_amino_acid": false
+     },
+     {
+      "alternatives": 19,
+      "alternatives_strictly_better": 5,
+      "codons": [
+       "ATA"
+      ],
+      "lowers_cost_vs_standard": true,
+      "neighbour_alternatives_strictly_better": 2,
+      "neighbour_amino_acids": "KLMRTV",
+      "reassigned_to": "M",
+      "standard": "I",
+      "tables": [
+       2,
+       3,
+       5,
+       13,
+       21
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 19,
+      "alternatives_strictly_better": 3,
+      "codons": [
+       "AAA"
+      ],
+      "lowers_cost_vs_standard": true,
+      "neighbour_alternatives_strictly_better": 2,
+      "neighbour_amino_acids": "EINQRT",
+      "reassigned_to": "N",
+      "standard": "K",
+      "tables": [
+       9,
+       14,
+       21
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 19,
+      "alternatives_strictly_better": 1,
+      "codons": [
+       "AGA",
+       "AGG"
+      ],
+      "lowers_cost_vs_standard": true,
+      "neighbour_alternatives_strictly_better": 1,
+      "neighbour_amino_acids": "GIKMSTW",
+      "reassigned_to": "G",
+      "standard": "R",
+      "tables": [
+       13
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 19,
+      "alternatives_strictly_better": 12,
+      "codons": [
+       "AGG"
+      ],
+      "lowers_cost_vs_standard": false,
+      "neighbour_alternatives_strictly_better": 5,
+      "neighbour_amino_acids": "GKMSTW",
+      "reassigned_to": "K",
+      "standard": "R",
+      "tables": [
+       24,
+       33
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 19,
+      "alternatives_strictly_better": 0,
+      "codons": [
+       "AGG"
+      ],
+      "lowers_cost_vs_standard": true,
+      "neighbour_alternatives_strictly_better": 0,
+      "neighbour_amino_acids": "GKMSTW",
+      "reassigned_to": "S",
+      "standard": "R",
+      "tables": [
+       5,
+       9,
+       14,
+       21
+      ],
+      "target_is_neighbour_amino_acid": true
+     },
+     {
+      "alternatives": 19,
+      "alternatives_strictly_better": 1,
+      "codons": [
+       "AGA"
+      ],
+      "lowers_cost_vs_standard": true,
+      "neighbour_alternatives_strictly_better": 1,
+      "neighbour_amino_acids": "GIKST",
+      "reassigned_to": "S",
+      "standard": "R",
+      "tables": [
+       5,
+       9,
+       14,
+       21,
+       24,
+       33
+      ],
+      "target_is_neighbour_amino_acid": true
+     }
+    ],
+    "units_lowering_cost": 8,
+    "units_to_amino_acid": 19,
+    "units_to_stop_not_ranked": [
+     {
+      "codons": [
+       "TTA"
+      ],
+      "reassigned_to": "*",
+      "standard": "L",
+      "tables": [
+       23
+      ]
+     },
+     {
+      "codons": [
+       "TCA"
+      ],
+      "reassigned_to": "*",
+      "standard": "S",
+      "tables": [
+       22
+      ]
+     },
+     {
+      "codons": [
+       "AGA",
+       "AGG"
+      ],
+      "reassigned_to": "*",
+      "standard": "R",
+      "tables": [
+       2
+      ]
+     }
+    ],
+    "units_whose_target_is_a_neighbour_amino_acid": 16
+   },
+   "tables_closer_to_lumpable_than_standard": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "9",
+    "10",
+    "13",
+    "14",
+    "21",
+    "24",
+    "25",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "33"
+   ],
+   "tables_with_lower_polar_cost_than_standard": [
+    "2",
+    "3",
+    "5",
+    "9",
+    "13",
+    "14",
+    "21",
+    "25",
+    "26"
+   ]
+  },
+  "polar_requirement_tenths": {
+   "A": 70,
+   "C": 48,
+   "D": 130,
+   "E": 125,
+   "F": 50,
+   "G": 79,
+   "H": 84,
+   "I": 49,
+   "K": 101,
+   "L": 49,
+   "M": 53,
+   "N": 100,
+   "P": 66,
+   "Q": 86,
+   "R": 91,
+   "S": 75,
+   "T": 66,
+   "V": 56,
+   "W": 52,
+   "Y": 54
+  },
+  "source": {
+   "file": "data/gc.prt",
+   "sha256": "2aecbdd09ecc5e0d233c105090a593737298ef93d88f6bc0c1bef26df6051a04",
+   "tables": 27
+  },
+  "standard_code": {
+   "amino_acid_permutations": {
+    "draws": 99999,
+    "draws_with_cost_at_most_observed": 8,
+    "observed_cost_check": "136591/26300",
+    "oracle_class": "sampled",
+    "p_value": "9/100000",
+    "seed": "bi0-genetic-code|amino-acid-permutations"
+   },
+   "amino_acid_swaps": {
+    "best_swap": "R<->Y",
+    "best_swap_cost": "4845/1052",
+    "cost_equal": 2,
+    "cost_lower": 28,
+    "family_size": 190
+   },
+   "pairing_scan": [
+    {
+     "by_position": [
+      {
+       "chemical_pairing_is_strictly_lowest": true,
+       "cost_TA_CG": "29063/5800",
+       "cost_TC_AG": "533/116",
+       "cost_TG_CA": "29213/5800",
+       "position": 1
+      },
+      {
+       "chemical_pairing_is_strictly_lowest": true,
+       "cost_TA_CG": "15003/1300",
+       "cost_TC_AG": "54791/5900",
+       "cost_TG_CA": "126991/11700",
+       "position": 2
+      },
+      {
+       "chemical_pairing_is_strictly_lowest": true,
+       "cost_TA_CG": "917/5850",
+       "cost_TC_AG": "311/2950",
+       "cost_TG_CA": "917/5850",
+       "position": 3
+      }
+     ],
+     "chemical_pairing": {
+      "largest_spread": "1/4",
+      "sum_squares": "133/96",
+      "weighted_cost": "82063/17600"
+     },
+     "choices": 27,
+     "choices_with_equal_sum_squares": 1,
+     "choices_with_equal_weighted_cost": 0,
+     "choices_with_lower_weighted_cost": 0,
+     "choices_with_smaller_sum_squares": 2,
+     "kappa": "2"
+    },
+    {
+     "by_position": [
+      {
+       "chemical_pairing_is_strictly_lowest": true,
+       "cost_TA_CG": "22363/4350",
+       "cost_TC_AG": "37487/8700",
+       "cost_TG_CA": "11294/2175",
+       "position": 1
+      },
+      {
+       "chemical_pairing_is_strictly_lowest": true,
+       "cost_TA_CG": "219281/17500",
+       "cost_TC_AG": "71473/8900",
+       "cost_TG_CA": "195173/17500",
+       "position": 2
+      },
+      {
+       "chemical_pairing_is_strictly_lowest": true,
+       "cost_TA_CG": "1523/8750",
+       "cost_TC_AG": "319/4450",
+       "cost_TG_CA": "1523/8750",
+       "position": 3
+      }
+     ],
+     "chemical_pairing": {
+      "largest_spread": "5/18",
+      "sum_squares": "1111/648",
+      "weighted_cost": "54799/13250"
+     },
+     "choices": 27,
+     "choices_with_equal_sum_squares": 0,
+     "choices_with_equal_weighted_cost": 0,
+     "choices_with_lower_weighted_cost": 0,
+     "choices_with_smaller_sum_squares": 2,
+     "kappa": "4"
+    }
+   ],
+   "polar_cost": "136591/26300",
+   "relabelling_orbit": {
+    "cost_equal": 82944,
+    "cost_higher": 0,
+    "cost_lower": 0,
+    "distinct_codes": 41472,
+    "family_size": 82944,
+    "reading": "this family cannot discriminate under an unweighted cost"
+   },
+   "within_pair_mean_change": [
+    {
+     "TA_CG": "15663/2900",
+     "TC_AG": "10837/2900",
+     "TG_CA": "15963/2900",
+     "chemical_pairing_is_strictly_lowest": true,
+     "position": 1
+    },
+    {
+     "TA_CG": "42127/2900",
+     "TC_AG": "8341/1500",
+     "TG_CA": "34091/2900",
+     "chemical_pairing_is_strictly_lowest": true,
+     "position": 2
+    },
+    {
+     "TA_CG": "303/1450",
+     "TC_AG": "2/375",
+     "TG_CA": "303/1450",
+     "chemical_pairing_is_strictly_lowest": true,
+     "position": 3
+    }
+   ]
+  },
+  "tables": {
+   "1": {
+    "codons_differing_from_standard": 0,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 77,
+     "largest_spread": "1/3",
+     "sum_squares": "77/54"
+    },
+    "name": "Standard",
+    "polar_cost": "136591/26300",
+    "polar_cost_by_position": [
+     "42463/8700",
+     "929/88",
+     "307/2200"
+    ],
+    "polar_cost_vs_standard": "equal",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 6,
+      "TC|A|G": 1
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 3
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "10": {
+    "codons_differing_from_standard": 1,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 75,
+     "largest_spread": "1/3",
+     "sum_squares": "613/486"
+    },
+    "name": "Euplotid Nuclear",
+    "polar_cost": "35499/6775",
+    "polar_cost_by_position": [
+     "23561/4500",
+     "3121/300",
+     "311/2275"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG",
+      "ACTG/GCAT",
+      "AGTC/GCAT"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 2,
+      "TC|AG": 6
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TCA|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "11": {
+    "codons_differing_from_standard": 0,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 77,
+     "largest_spread": "1/3",
+     "sum_squares": "77/54"
+    },
+    "name": "Bacterial, Archaeal and Plant Plastid",
+    "polar_cost": "136591/26300",
+    "polar_cost_by_position": [
+     "42463/8700",
+     "929/88",
+     "307/2200"
+    ],
+    "polar_cost_vs_standard": "equal",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 6,
+      "TC|A|G": 1
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 3
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "12": {
+    "codons_differing_from_standard": 1,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 86,
+     "largest_spread": "4/9",
+     "sum_squares": "27851/17010"
+    },
+    "name": "Alternative Yeast Nuclear",
+    "polar_cost": "137111/26300",
+    "polar_cost_by_position": [
+     "43919/8700",
+     "511/50",
+     "37/100"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 7,
+     "of_which_same_permutation_at_both_positions": [],
+     "relabellings_exchanging_fourfold_with_rest": [],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 2
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 7,
+      "TCA|G": 2,
+      "TC|AG": 6,
+      "TC|A|G": 1
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCA|G",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      6,
+      7
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 3
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "13": {
+    "codons_differing_from_standard": 4,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 57,
+     "largest_spread": "1/3",
+     "sum_squares": "94/81"
+    },
+    "name": "Ascidian Mitochondrial",
+    "polar_cost": "33969/6775",
+    "polar_cost_by_position": [
+     "22321/4500",
+     "5051/500",
+     "79/2275"
+    ],
+    "polar_cost_vs_standard": "lower",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TCAG/GCAT",
+      "TGAC/TCAG",
+      "TGAC/GCAT",
+      "ACTG/TCAG",
+      "ACTG/GCAT",
+      "AGTC/TCAG",
+      "AGTC/GCAT"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TC|AG": 8
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TC|AG",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/TCGA",
+     "TCAG/TCAG/CTAG",
+     "TCAG/TCAG/CTGA"
+    ],
+    "synonymy_symmetry_count": 4
+   },
+   "14": {
+    "codons_differing_from_standard": 5,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 72,
+     "largest_spread": "2/9",
+     "sum_squares": "941/972"
+    },
+    "name": "Alternative Flatworm Mitochondrial",
+    "polar_cost": "144643/27900",
+    "polar_cost_by_position": [
+     "17569/3100",
+     "30567/3100",
+     "47/1860"
+    ],
+    "polar_cost_vs_standard": "lower",
+    "rumer": {
+     "fourfold_box_count": 9,
+     "of_which_same_permutation_at_both_positions": [],
+     "relabellings_exchanging_fourfold_with_rest": [],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 2
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 9,
+      "TCA|G": 3,
+      "TC|AG": 4
+     },
+     "box_patterns": {
+      "AA": "TCA|G",
+      "AC": "TCAG",
+      "AG": "TCAG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TCA|G",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      8
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "AG",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 1
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "15": {
+    "codons_differing_from_standard": 1,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 89,
+     "largest_spread": "1/3",
+     "sum_squares": "251/162"
+    },
+    "name": "Blepharisma Macronuclear",
+    "polar_cost": "143031/27100",
+    "polar_cost_by_position": [
+     "44209/9000",
+     "47773/4550",
+     "91/250"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 5,
+      "TC|A|G": 2
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|A|G",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "16": {
+    "codons_differing_from_standard": 1,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 87,
+     "largest_spread": "1/3",
+     "sum_squares": "5465/3402"
+    },
+    "name": "Chlorophycean Mitochondrial",
+    "polar_cost": "5887/1084",
+    "polar_cost_by_position": [
+     "6539/1125",
+     "18717/1820",
+     "71/500"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 5,
+      "TC|A|G": 2
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|A|G",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      7
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "2": {
+    "codons_differing_from_standard": 4,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 61,
+     "largest_spread": "2/9",
+     "sum_squares": "28/27"
+    },
+    "name": "Vertebrate Mitochondrial",
+    "polar_cost": "16426/3175",
+    "polar_cost_by_position": [
+     "383/75",
+     "1471/140",
+     "63/2150"
+    ],
+    "polar_cost_vs_standard": "lower",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TCAG/GCAT",
+      "TGAC/TCAG",
+      "TGAC/GCAT",
+      "ACTG/TCAG",
+      "ACTG/GCAT",
+      "AGTC/TCAG",
+      "AGTC/GCAT"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TC|AG": 8
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TC|AG",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 4
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/TCGA",
+     "TCAG/TCAG/CTAG",
+     "TCAG/TCAG/CTGA"
+    ],
+    "synonymy_symmetry_count": 4
+   },
+   "21": {
+    "codons_differing_from_standard": 5,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 63,
+     "largest_spread": "2/9",
+     "sum_squares": "895/972"
+    },
+    "name": "Trematode Mitochondrial",
+    "polar_cost": "33824/6775",
+    "polar_cost_by_position": [
+     "22259/4500",
+     "90527/9000",
+     "251/9100"
+    ],
+    "polar_cost_vs_standard": "lower",
+    "rumer": {
+     "fourfold_box_count": 9,
+     "of_which_same_permutation_at_both_positions": [],
+     "relabellings_exchanging_fourfold_with_rest": [],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 2
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 9,
+      "TCA|G": 1,
+      "TC|AG": 6
+     },
+     "box_patterns": {
+      "AA": "TCA|G",
+      "AC": "TCAG",
+      "AG": "TCAG",
+      "AT": "TC|AG",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      8
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "AG",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "22": {
+    "codons_differing_from_standard": 2,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 96,
+     "largest_spread": "1/3",
+     "sum_squares": "2116/1215"
+    },
+    "name": "Scenedesmus obliquus Mitochondrial",
+    "polar_cost": "18289/3300",
+    "polar_cost_by_position": [
+     "695/116",
+     "92909/9000",
+     "213/1450"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 7,
+     "of_which_same_permutation_at_both_positions": [],
+     "relabellings_exchanging_fourfold_with_rest": [],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 4
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 7,
+      "TCA|G": 1,
+      "TCG|A": 1,
+      "TC|AG": 5,
+      "TC|A|G": 2
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|A|G",
+      "TC": "TCG|A",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      6,
+      7
+     ],
+     "fourfold_boxes": [
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 3
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "23": {
+    "codons_differing_from_standard": 1,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 82,
+     "largest_spread": "1/3",
+     "sum_squares": "1927/1215"
+    },
+    "name": "Thraustochytrium Mitochondrial",
+    "polar_cost": "16983/3200",
+    "polar_cost_by_position": [
+     "7069/1400",
+     "23056/2175",
+     "613/4250"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 5,
+      "TC|A|G": 2
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|A|G"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 4
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "24": {
+    "codons_differing_from_standard": 3,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 69,
+     "largest_spread": "1/3",
+     "sum_squares": "137/126"
+    },
+    "name": "Rhabdopleuridae Mitochondrial",
+    "polar_cost": "35674/6775",
+    "polar_cost_by_position": [
+     "4669/900",
+     "46871/4500",
+     "566/2275"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TCAG/GCAT",
+      "TGAC/TCAG",
+      "TGAC/GCAT"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 2,
+      "TC|AG": 6
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TCA|G",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      7
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "25": {
+    "codons_differing_from_standard": 1,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 75,
+     "largest_spread": "1/3",
+     "sum_squares": "1672/1215"
+    },
+    "name": "Candidate Division SR1 and Gracilibacteria",
+    "polar_cost": "70223/13550",
+    "polar_cost_by_position": [
+     "42751/9000",
+     "1303/125",
+     "3879/9100"
+    ],
+    "polar_cost_vs_standard": "lower",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 6,
+      "TC|A|G": 1
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "26": {
+    "codons_differing_from_standard": 1,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 92,
+     "largest_spread": "4/9",
+     "sum_squares": "839/486"
+    },
+    "name": "Pachysolen tannophilus Nuclear",
+    "polar_cost": "68033/13150",
+    "polar_cost_by_position": [
+     "10831/2175",
+     "90191/8800",
+     "2551/8800"
+    ],
+    "polar_cost_vs_standard": "lower",
+    "rumer": {
+     "fourfold_box_count": 7,
+     "of_which_same_permutation_at_both_positions": [],
+     "relabellings_exchanging_fourfold_with_rest": [],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 2
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 7,
+      "TCA|G": 2,
+      "TC|AG": 6,
+      "TC|A|G": 1
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCA|G",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 3
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "27": {
+    "codons_differing_from_standard": 3,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 71,
+     "largest_spread": "1/3",
+     "sum_squares": "109/81"
+    },
+    "name": "Karyorelict Nuclear",
+    "polar_cost": "38453/7200",
+    "polar_cost_by_position": [
+     "24863/4800",
+     "3291/320",
+     "1339/2400"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 7
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 0
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "28": {
+    "codons_differing_from_standard": 3,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 71,
+     "largest_spread": "1/3",
+     "sum_squares": "109/81"
+    },
+    "name": "Condylostoma Nuclear",
+    "polar_cost": "38453/7200",
+    "polar_cost_by_position": [
+     "24863/4800",
+     "3291/320",
+     "1339/2400"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 7
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 0
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "29": {
+    "codons_differing_from_standard": 2,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 80,
+     "largest_spread": "1/3",
+     "sum_squares": "110/81"
+    },
+    "name": "Mesodinium Nuclear",
+    "polar_cost": "6163/1116",
+    "polar_cost_by_position": [
+     "59011/9300",
+     "23459/2325",
+     "307/2325"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 9,
+     "of_which_same_permutation_at_both_positions": [],
+     "relabellings_exchanging_fourfold_with_rest": [],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 4
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 9,
+      "TCA|G": 1,
+      "TC|AG": 5,
+      "TC|A|G": 1
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TCAG",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "TA",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 1
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "3": {
+    "codons_differing_from_standard": 6,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 50,
+     "largest_spread": "1/3",
+     "sum_squares": "268/243"
+    },
+    "name": "Yeast Mitochondrial",
+    "polar_cost": "33206/6775",
+    "polar_cost_by_position": [
+     "2689/500",
+     "41573/4500",
+     "319/2275"
+    ],
+    "polar_cost_vs_standard": "lower",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TCAG/GCAT",
+      "TGAC/TCAG",
+      "TGAC/GCAT",
+      "ACTG/TCAG",
+      "ACTG/GCAT",
+      "AGTC/TCAG",
+      "AGTC/GCAT"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TC|AG": 8
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TC|AG",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      8
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/TCGA",
+     "TCAG/TCAG/CTAG",
+     "TCAG/TCAG/CTGA"
+    ],
+    "synonymy_symmetry_count": 4
+   },
+   "30": {
+    "codons_differing_from_standard": 2,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 79,
+     "largest_spread": "1/3",
+     "sum_squares": "346/243"
+    },
+    "name": "Peritrich Nuclear",
+    "polar_cost": "18283/2790",
+    "polar_cost_by_position": [
+     "46657/9300",
+     "114781/9300",
+     "5348/2325"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 6,
+      "TC|A|G": 1
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 1
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "31": {
+    "codons_differing_from_standard": 3,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 74,
+     "largest_spread": "1/3",
+     "sum_squares": "337/243"
+    },
+    "name": "Blastocrithidia Nuclear",
+    "polar_cost": "1925/288",
+    "polar_cost_by_position": [
+     "12607/2400",
+     "5027/400",
+     "1339/600"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 7
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 0
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "32": {
+    "codons_differing_from_standard": 1,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 88,
+     "largest_spread": "1/3",
+     "sum_squares": "763/486"
+    },
+    "name": "Balanophoraceae Plastid",
+    "polar_cost": "146023/27100",
+    "polar_cost_by_position": [
+     "51349/9000",
+     "46719/4550",
+     "103/750"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 5,
+      "TC|A|G": 2
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|A|G",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "33": {
+    "codons_differing_from_standard": 4,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 87,
+     "largest_spread": "1/3",
+     "sum_squares": "4135/3402"
+    },
+    "name": "Cephalodiscidae Mitochondrial",
+    "polar_cost": "2524/465",
+    "polar_cost_by_position": [
+     "13741/2325",
+     "7851/775",
+     "566/2325"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TCAG/GCAT",
+      "TGAC/TCAG",
+      "TGAC/GCAT"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 3,
+      "TC|AG": 5
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TCA|G",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TCA|G",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      7
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 1
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "4": {
+    "codons_differing_from_standard": 1,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 66,
+     "largest_spread": "1/3",
+     "sum_squares": "295/243"
+    },
+    "name": "Mold Mitochondrial; Protozoan Mitochondrial; Coelenterate",
+    "polar_cost": "35233/6775",
+    "polar_cost_by_position": [
+     "23117/4500",
+     "5191/500",
+     "9/65"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 7
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "5": {
+    "codons_differing_from_standard": 4,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 47,
+     "largest_spread": "2/9",
+     "sum_squares": "22/27"
+    },
+    "name": "Invertebrate Mitochondrial",
+    "polar_cost": "33873/6775",
+    "polar_cost_by_position": [
+     "22249/4500",
+     "45371/4500",
+     "9/325"
+    ],
+    "polar_cost_vs_standard": "lower",
+    "rumer": {
+     "fourfold_box_count": 9,
+     "of_which_same_permutation_at_both_positions": [],
+     "relabellings_exchanging_fourfold_with_rest": [],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 2
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 9,
+      "TC|AG": 7
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TCAG",
+      "AT": "TC|AG",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      8
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "AG",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/TCGA",
+     "TCAG/TCAG/CTAG",
+     "TCAG/TCAG/CTGA"
+    ],
+    "synonymy_symmetry_count": 4
+   },
+   "6": {
+    "codons_differing_from_standard": 2,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 76,
+     "largest_spread": "1/3",
+     "sum_squares": "112/81"
+    },
+    "name": "Ciliate Nuclear; Dasycladacean Nuclear; Hexamita Nuclear",
+    "polar_cost": "29663/5580",
+    "polar_cost_by_position": [
+     "9191/1860",
+     "24259/2325",
+     "1331/2325"
+    ],
+    "polar_cost_vs_standard": "higher",
+    "rumer": {
+     "fourfold_box_count": 8,
+     "of_which_same_permutation_at_both_positions": [
+      "GACT/GACT"
+     ],
+     "relabellings_exchanging_fourfold_with_rest": [
+      "CTGA/TACG",
+      "CTGA/GACT",
+      "CAGT/TACG",
+      "CAGT/GACT",
+      "GTCA/TACG",
+      "GTCA/GACT",
+      "GACT/TACG",
+      "GACT/GACT"
+     ],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 8
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 8,
+      "TCA|G": 1,
+      "TC|AG": 6,
+      "TC|A|G": 1
+     },
+     "box_patterns": {
+      "AA": "TC|AG",
+      "AC": "TCAG",
+      "AG": "TC|AG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|A|G",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 1
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   },
+   "9": {
+    "codons_differing_from_standard": 4,
+    "lumpability_uniform": {
+     "block_pairs_that_vary": 61,
+     "largest_spread": "2/9",
+     "sum_squares": "217/243"
+    },
+    "name": "Echinoderm Mitochondrial; Flatworm Mitochondrial",
+    "polar_cost": "33998/6775",
+    "polar_cost_by_position": [
+     "7421/1500",
+     "91231/9000",
+     "47/1820"
+    ],
+    "polar_cost_vs_standard": "lower",
+    "rumer": {
+     "fourfold_box_count": 9,
+     "of_which_same_permutation_at_both_positions": [],
+     "relabellings_exchanging_fourfold_with_rest": [],
+     "relabellings_fixing_every_box_pattern": [
+      "TCAG/TCAG",
+      "TGAC/TCAG"
+     ],
+     "relabellings_fixing_fourfold_set": 2
+    },
+    "structure": {
+     "amino_acids_encoded": 20,
+     "box_pattern_counts": {
+      "TCAG": 9,
+      "TCA|G": 2,
+      "TC|AG": 5
+     },
+     "box_patterns": {
+      "AA": "TCA|G",
+      "AC": "TCAG",
+      "AG": "TCAG",
+      "AT": "TCA|G",
+      "CA": "TC|AG",
+      "CC": "TCAG",
+      "CG": "TCAG",
+      "CT": "TCAG",
+      "GA": "TC|AG",
+      "GC": "TCAG",
+      "GG": "TCAG",
+      "GT": "TCAG",
+      "TA": "TC|AG",
+      "TC": "TCAG",
+      "TG": "TC|AG",
+      "TT": "TC|AG"
+     },
+     "degeneracy_multiset": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      8
+     ],
+     "fourfold_boxes": [
+      "TC",
+      "CT",
+      "CC",
+      "CG",
+      "AC",
+      "AG",
+      "GT",
+      "GC",
+      "GG"
+     ],
+     "stop_codons": 2
+    },
+    "synonymy_symmetries": [
+     "TCAG/TCAG/TCAG",
+     "TCAG/TCAG/CTAG"
+    ],
+    "synonymy_symmetry_count": 2
+   }
+  }
+ },
+ "payload_sha256": "d8d40b96d0aa1b04fede8bd761e0c85204c5f8105869754dfe9624fde826fe2a"
+}
