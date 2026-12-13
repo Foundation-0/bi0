@@ -40,10 +40,27 @@ Independent re-computation: [`verification/checks/check_001_genetic_code_cleanro
 | Is the codon process a process on amino acids? | No table is exactly lumpable. For the standard code the largest spread is 1/3. Eighteen of the 26 variants are closer to lumpable than the standard code. |
 
 **The layer that was peeled.** The apparent finding "natural reassignments
-improve robustness" holds against a loose comparison and vanishes against a
-tighter one. What survives is simpler: reassigned codons take the meaning of
-a neighbour. With 6 and 10 events in the two groups the tighter test has
-little power, so "vanishes" means "not shown", not "shown absent".
+improve robustness" holds only for reassigned sense codons and only against
+a loose comparison (any other amino acid: p about 0.005 for the 9 sense
+events, about 0.07 for all 19). Against the tighter comparison (an amino
+acid one base change away) it is gone (p about 0.21 for sense events, 0.29
+for all). What survives is simpler: reassigned codons take the meaning of a
+neighbour.
+
+A second, independent pass
+([`check_004`](verification/checks/check_004_advocate_narrowing.py))
+reproduced these numbers and put figures on how much the tighter test could
+have seen. Three sense events leave at the tighter level because their new
+amino acid is not a neighbour; the six that stay still show the loose-level
+signal on their own, so the loss comes from tightening the comparison and
+not from dropping events. For those six, the test needed a rank sum of 7 or
+less, saw 11, and chance gives 15. It would certainly have detected a rule
+of "always one of the two cheapest neighbours". Against a preference as
+strong as the loose-level signal it had about an even chance. So a strong
+preference for the cheapest neighbour is excluded, and a mild one is
+neither shown nor excluded. Six variations that might have rescued the
+claim were tried and are listed in that script; none that keeps the
+one-step comparison reaches 1 in 20.
 
 **Rumer's symmetry, counted.** Swapping T with G and C with A in the first
 two positions exchanges the eight "four-fold" codon boxes with the other
@@ -62,8 +79,15 @@ eight. Exactly 8 of the 576 relabellings do this.
   exists for 744 of 12,870 (about 6%) and for 300 of 1,020 nested patterns
   (about 29%).
 
-So the symmetry is real and exact, and it is mostly what one should expect
-from a half-filled, nested pattern.
+So the symmetry is real and exact. That *some* exchange exists is what most
+nested half-filled patterns have, and every one whose row sizes are their
+own complement. Rumer's particular form, the same swap at both positions,
+is less common: 5 in 17 of the nested patterns, and 48 of the 72 patterns
+with the real row sizes (1, 1, 3, 3). The strongest case for calling it
+special is that only about 6% of *all* half-filled patterns have a same-swap
+exchange; that figure is small because nestedness is rare (about 8%), not
+because the exchange is. The second pass in `check_004` reproduced every
+count by two methods.
 
 Limits: polar requirement is one property among many; the values are the
 1966 scale as tabulated by two later papers (the 1966 paper itself was not

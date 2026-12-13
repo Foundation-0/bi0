@@ -77,6 +77,9 @@ curveball chain rather than by the data:
   E5  diagnostics: lag-1 autocorrelation of the NODF series of each chain,
       share of draws equal to the data, null means compared across
       samplers.
+  E6  the receipt's per-network p-values against this script's, over all
+      kept networks: a sampler in the receipt that leaned towards more or
+      less nested matrices would show as a one-sided shift.
 """
 
 import argparse
@@ -1301,6 +1304,57 @@ def run(draws, seed):
                  "fewer than 95%% of draws differ from the data on %d networks (own) %s and %d "
                  "(receipt) %s"
          % (len(frozen_cb), frozen_cb, len(sticky_cb), sticky_cb, len(sticky_rec), sticky_rec))
+
+    # E6 the receipt's sampler against this script's two samplers, all networks
+    def shift_test(rows_):
+        """rows_ = (p_a, m_a, p_b, m_b) per network. Returns networks used,
+        z^2 of the summed difference, and the dispersion chi-square / n,
+        with binomial variances from the pooled p (draws taken as
+        independent, which understates the noise of an autocorrelated
+        chain)."""
+        tot_d = Fraction(0)
+        tot_v = Fraction(0)
+        chi = Fraction(0)
+        used = 0
+        for (pa, ma, pb, mb) in rows_:
+            pooled = (pa * (ma + 1) + pb * (mb + 1)) / (ma + mb + 2)
+            v = pooled * (1 - pooled) * (Fraction(1, ma) + Fraction(1, mb))
+            if v == 0:
+                continue
+            d = pa - pb
+            tot_d += d
+            tot_v += v
+            chi += d * d / v
+            used += 1
+        if used == 0:
+            return 0, Fraction(0), Fraction(0), Fraction(0)
+        return used, tot_d * tot_d / tot_v, chi / used, tot_d / used
+
+    def z_text(z2):
+        return dec(Fraction(isqrt((z2.numerator * 10000) // z2.denominator), 100), 2)
+
+    shifts = (
+        ("N2 p_low: receipt vs own curveball",
+         [(theirs[n]["N2"]["p_low"], 999, mine[n]["N2"]["p_low"], draws) for n in common]),
+        ("N2 p_low: receipt vs own swap chain",
+         [(theirs[n]["N2"]["p_low"], 999, mine[n]["SW"]["p_low"], draws) for n in common]),
+        ("N2 p_low: own curveball vs own swap chain",
+         [(mine[n]["N2"]["p_low"], draws, mine[n]["SW"]["p_low"], draws) for n in common]),
+        ("N1 p_high: receipt vs own N1",
+         [(theirs[n]["N1"]["p_high"], 999, mine[n]["N1"]["p_high"], draws) for n in common]),
+    )
+    shift_ok = True
+    for (label, rows_) in shifts:
+        used, z2, disp, mean_d = shift_test(rows_)
+        if z2 > 16:
+            shift_ok = False
+        note("INFO", "E6 %s: %d networks with a non-degenerate p; mean difference %s; |z| of "
+                     "the summed difference %s; dispersion (chi-square per network, 1 = pure "
+                     "binomial noise) %s"
+             % (label, used, dec(mean_d, 4), z_text(z2), dec(disp, 2)))
+    check("E6 no systematic shift between the receipt's p-values and this script's samplers "
+          "(|z| of the summed per-network difference at most 4 in each of the four comparisons "
+          "above)", shift_ok)
 
     # E4 exactly valid test on the focus set
     focus = sorted(set(n for n in common if theirs[n]["N2"]["p_low"] <= ONE_20)

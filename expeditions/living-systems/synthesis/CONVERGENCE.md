@@ -97,7 +97,8 @@ The pattern of four-fold codon boxes, drawn as a 4 by 4 table (first base
 by second base), is *nested* in exactly the sense used for the ecological
 networks: the sets of second bases allowed after each first base form a
 chain ({C} inside {T, C, G}). Among nested half-filled patterns, an
-exchange of Rumer's kind exists for 61 of every 85. So the genetic-code
+exchanging relabelling exists for 61 of every 85, and one that uses the
+same swap at both positions, as Rumer's does, for 5 of every 17. So the genetic-code
 track and the network track meet in one combinatorial object, the nested
 0/1 matrix. This is a shared tool. It is not a claim that codes and
 ecosystems share a mechanism.
