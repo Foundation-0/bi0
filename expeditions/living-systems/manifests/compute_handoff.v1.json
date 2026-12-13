@@ -2,7 +2,7 @@
   "schema": "aletheia.compute_handoff.v1",
   "generated_by": "aletheia-cli",
   "snapshot_date": "2026-12-13",
-  "source_repo": "local/living-systems",
+  "source_repo": "https://github.com/Foundation-0/bi0",
   "compute_tiers": {
     "tier_1_cpu": {
       "label": "Tier 1: Multi-Core Exact & Scientific CPU",
@@ -26,19 +26,43 @@
   "waves": [
     {
       "wave_id": "Wave-2A",
-      "name": "Wave 2 Continuation (biology)",
+      "name": "Follow-up plans raised by the first biology tracks",
       "tasks": [
         {
           "id": "W2A-1",
-          "title": "Heavy exact verification follow-up for biology",
+          "title": "Nestedness below chance with degrees fixed, one network per study",
           "compute_tier": "tier_1_cpu",
           "target_repos": [
-            "local/living-systems"
+            "https://github.com/Foundation-0/bi0"
           ],
-          "bootstrap_command": "python3 -I -O -B -W error tests/run_all.py",
-          "hypothesis": "State the explicit falsifiable mathematical or scientific hypothesis to test in Wave 2.",
+          "bootstrap_command": "python3 -I -B expeditions/living-systems/probes/biology/mutualistic_webs.py --stage calibrate",
+          "hypothesis": "With row and column degrees fixed and one network per study chosen by a rule fixed in advance, more than 5 percent of Web of Life mutualistic networks have NODF in the lowest 5 percent of fixed-degree draws, under two independent samplers.",
+          "oracle_class": "sampled",
+          "falsification_gate": "Falsified if the share is not above 5 percent by an exact binomial test at the level fixed in the new plan, or if the two samplers disagree on the score."
+        },
+        {
+          "id": "W2A-2",
+          "title": "Metabolic scaling exponent by mammal order, with relatedness respected",
+          "compute_tier": "tier_1_cpu",
+          "target_repos": [
+            "https://github.com/Foundation-0/bi0"
+          ],
+          "bootstrap_command": "python3 -I -B expeditions/living-systems/probes/biology/trait_tables.py --stage selftest",
+          "hypothesis": "On a trait table not used in PREREG-001, the sign-count exponent bracket for rodents lies below the bracket for carnivores, with permutations restricted to within-family shuffles.",
+          "oracle_class": "sampled",
+          "falsification_gate": "Falsified if the two brackets overlap or the order is reversed on the sealed part of the new table."
+        },
+        {
+          "id": "W2A-3",
+          "title": "Equitable partitions of the codon graph with the standard block sizes",
+          "compute_tier": "tier_2_formal_heavy_exact",
+          "target_repos": [
+            "https://github.com/Foundation-0/bi0"
+          ],
+          "bootstrap_command": "python3 -I -B expeditions/living-systems/probes/biology/genetic_code_structure.py --check expeditions/living-systems/probes/biology/genetic_code_receipt.json",
+          "hypothesis": "No partition of the 64 vertices of H(3,4) into blocks of the sizes used by the standard genetic code is equitable, so no code of that shape is exactly lumpable under the uniform single-base walk.",
           "oracle_class": "exact",
-          "falsification_gate": "Falsified if any clean-room exact check violates the claimed bound or fails R4/R5 parity."
+          "falsification_gate": "Falsified by exhibiting one equitable partition with those block sizes; confirmed only by an exhaustive search with a machine-checkable certificate."
         }
       ]
     }

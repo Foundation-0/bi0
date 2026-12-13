@@ -3,7 +3,8 @@
 A survey made on 31 October 2026, when bi0 was set up. It gathers the life-science leads from Foundation0's scouting
 of 18 and 19 October 2026 ([life sciences](https://github.com/Foundation-0/f0/blob/main/deep-fields/scouting/life-sciences.md),
 [second pass](https://github.com/Foundation-0/f0/blob/main/deep-fields/scouting/2026-10-19.md)) and of 31 October
-2026 ([tissue electrical properties](https://github.com/Foundation-0/f0/blob/main/deep-fields/scouting/tissue-electrical.md)).
+2026 ([tissue electrical properties](https://github.com/Foundation-0/f0/blob/main/deep-fields/scouting/tissue-electrical.md)). (On 13 December 2026
+that last file was not on f0's main branch; the link is kept as written.)
 Every number below comes from those reports, where each has its source. Re-check a number before you build on it.
 
 Foundation0's habit is the same in every field: pick a question whose answer anyone can check, let AI agents do the
@@ -130,6 +131,66 @@ a tRNA with the matching anticodon.
 11,779 genes of unknown function.
 
 **Line.** No toxin or virulence families. DOE's BERIL project is starting on this, so check overlap first.
+
+## Exact structure, comparative biology and ecology (opened 13 December 2026)
+
+These four entries were added when the [living-systems](expeditions/living-systems/) folder was opened. Their numbers
+come from that folder's receipts, not from the scouting reports above. All are pilots, written by an AI agent and not
+reviewed by a person.
+
+### 11. The genetic code as an exact object (started: [living-systems, study 1](expeditions/living-systems/README.md))
+
+**Question.** What is exactly true of the published code tables: how robust they are to single-base changes, which
+symmetries they have, and whether a mutation process on codons can be described on amino acids alone?
+
+**Fit.** The tables are 64 letters each. Every claim can be decided in whole numbers, and proved or enumerated.
+
+**Checking.** A receipt that re-runs to the same hash; a second implementation written without sight of the first;
+finite facts checked by the Lean kernel.
+
+**Done so far.** See the project table in the README. Entry 8 above (alternative codes in metagenome-assembled
+genomes) would supply new reassignments that can be scored the same way: does the codon take a neighbour's amino acid?
+
+**Next.** Whether any code with the standard block sizes can be exactly lumpable (lead P3 in the folder).
+
+### 12. Agreement between trait databases, and scaling laws without logarithms (started: [study 2](expeditions/living-systems/README.md))
+
+**Question.** Do the trait tables that comparative biology relies on agree with each other, and what do scaling
+tests say when they are run on a sealed half of the data with the plan fixed first?
+
+**Fit.** Tables download in seconds. The exponent can be bracketed by exact integer comparisons, and it is proved
+that units cannot affect it.
+
+**Checking.** Plan committed before analysis; one verdict run, logged; an independent re-computation from the plan
+text.
+
+**Done so far.** AnAge against PanTHERIA for mammals. No suspected error has been sent to either database.
+
+**Next.** Exponents by order with relatedness respected (lead P2). A phylogeny is the missing ingredient throughout.
+
+### 13. Structure of ecological networks against the right null (started: [study 3](expeditions/living-systems/README.md))
+
+**Question.** Which reported regularities of ecological networks survive once each species' number of partners is
+held fixed?
+
+**Fit.** Hundreds of public networks; nestedness is an exact fraction; the nulls are cheap to sample.
+
+**Checking.** Known-answer calibration before data; predictions scored once.
+
+**Done so far.** Nestedness in 149 Web of Life networks. One prediction missed and is now a lead (P1).
+
+### 14. Machine-checked identities of population biology (started: [study 4](expeditions/living-systems/README.md))
+
+**Question.** Which of the identities the field leans on (Price equation, Hardy-Weinberg, saturating kinetics) can
+be stated without fractions and proved from Lean's core library?
+
+**Fit.** Short proofs, no dependencies, and the same objects appear in other Foundation0 repositories.
+
+**Checking.** `lake build`, and a printed list of the axioms each theorem uses.
+
+**Done so far.** 23 theorems. Three objects were handed to code in `continuum` and returned the same exact numbers.
+
+**Next.** A cross-ratio test of saturating kinetics on real measurements, with an error model (lead P4).
 
 ## Smaller leads
 
