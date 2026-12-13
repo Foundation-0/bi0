@@ -160,10 +160,24 @@ random networks under two rules.
 
 Reading: nestedness in these networks is accounted for by how many
 partners each species has, which is the known result. The miss says that,
-given those numbers, some networks are less nested than chance. It should
-not be leaned on yet: networks from the same study are not independent
-(one study supplies 8 of the 26), and the unplanned count with one network
-per study is 10 of 64. It is recorded as open lead P1.
+given those numbers, some networks are less nested than chance.
+
+An independent re-computation
+([`check_003`](verification/checks/check_003_mutualistic_webs_cleanroom.py),
+written from the plan without sight of the script) reproduced all 149
+nestedness fractions exactly and scored the three predictions the same way.
+Because W3 missed, it also tested whether the random networks themselves
+could be at fault. They are not, as far as it could tell: three different
+samplers, one of them exactly valid whatever the chain length, give between
+25 and 29 networks across seeds, and every run scores a miss. On small
+cases where all matrices can be listed, the sampler visits them uniformly.
+
+The miss should still not be leaned on, for two reasons that have nothing
+to do with the sampler. The margin is thin: a miss needs 23 networks, the
+run found 26, and random noise moves the count by about 2. And networks
+from one study are not independent: the 26 come from 13 studies, 16 of them
+from three studies that each supply many networks, and the unplanned count
+with one network per study is 10 of 64. It is recorded as open lead P1.
 
 ### 4. Identities checked by the Lean kernel
 
@@ -185,6 +199,22 @@ Lean file is the NCBI one.
 Three connections were executed against code in `continuum`, and the rest
 are listed as leads or turned down, in
 [`synthesis/CONVERGENCE.md`](synthesis/CONVERGENCE.md).
+
+## How it was checked
+
+| Check | Outcome |
+|---|---|
+| Each script re-run under three Python modes (`-I -B`, `-I -O -B`, `-I -B -W error`) | Same output hash in all three, for every receipt. |
+| Independent re-computation, written without sight of the analysis code | Four scripts in `verification/checks/` (genetic code, trait tables, networks, second pass on the two narrowing findings). All numbers reproduced except one statistic that depends on a tie rule the plan left open; reported as a disagreement, not hidden. |
+| Plans committed before results | Git ancestry verified for both plans (`aletheia audit-check --prereg-check`). |
+| Controls that must fail | Each independent script plants errors (a changed codon, masses multiplied by 1000, a shuffled table, a biased sampler) and confirms they are caught. |
+| Deleting safety checks one at a time (`aletheia mutate`) | Done for `rumer_null.py` only: 15 of 15 deletions caught. Not done for the other scripts. |
+| Lean | `lake build` from scratch; 23 theorems; none uses more than `propext` and `Quot.sound`; static audit clean. |
+| Static audit and safety scan of the tracked files (`aletheia audit-check --lean-audit --safety-scan`) | Pass. |
+| Headline numbers tied to receipt bytes (`aletheia research-verify`) | Pass, 10 of 10. |
+| Expedition health (`aletheia diagnose`) | Healthy, no warnings. |
+| Prior-art search | Done for every result; record in `peer-web/PRIOR_ART.md`. All results are labelled known or routine. |
+| Review by a person | None. |
 
 ## What is not shown
 

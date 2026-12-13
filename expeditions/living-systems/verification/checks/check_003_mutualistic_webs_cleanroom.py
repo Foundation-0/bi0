@@ -1055,7 +1055,8 @@ def run(draws, seed):
         try:
             if parse_fraction_text(ent.get("share")) != Fraction(rc[w], r_n):
                 internal_bad.append("%s share" % w)
-            tail_theirs = parse_fraction_text(ent.get("chance_of_at_least_this_count_at_rate_1_in_20"))
+            tail_theirs = parse_fraction_text(
+                ent.get("chance_of_at_least_this_count_at_rate_1_in_20"))
             if tail_theirs != binom_tail_ge(r_n, rc[w], ONE_20):
                 internal_bad.append("%s binomial tail" % w)
         except CheckError:
@@ -1245,7 +1246,8 @@ def run(draws, seed):
           % (sw_w3, n_kept, score_at_most_15(sw_w3, n_kept), my_w3,
              r_pred.get("W3", {}).get("count"), r_pred.get("W3", {}).get("score")))
     for tail in ("p_high", "p_low"):
-        dis_own = [n for n in kept if (mine[n]["N2"][tail] <= ONE_20) != (mine[n]["SW"][tail] <= ONE_20)]
+        dis_own = [n for n in kept
+                   if (mine[n]["N2"][tail] <= ONE_20) != (mine[n]["SW"][tail] <= ONE_20)]
         dis_rec = [n for n in common
                    if (mine[n]["SW"][tail] <= ONE_20) != (theirs[n]["N2"][tail] <= ONE_20)]
         note("INFO", "E3 %s <= 1/20 classification: swap sampler vs own curveball differ on %d "
@@ -1308,20 +1310,27 @@ def run(draws, seed):
     # E6 the receipt's sampler against this script's two samplers, all networks
     def shift_test(rows_):
         """rows_ = (p_a, m_a, p_b, m_b) per network. Returns networks used,
-        z^2 of the summed difference, and the dispersion chi-square / n,
-        with binomial variances from the pooled p (draws taken as
-        independent, which understates the noise of an autocorrelated
-        chain)."""
+        z^2 of the summed difference of the tail shares c/m, the dispersion
+        chi-square / n, and the mean difference, with binomial variances
+        from the pooled share (draws taken as independent, which
+        understates the noise of an autocorrelated chain)."""
         tot_d = Fraction(0)
         tot_v = Fraction(0)
         chi = Fraction(0)
         used = 0
         for (pa, ma, pb, mb) in rows_:
-            pooled = (pa * (ma + 1) + pb * (mb + 1)) / (ma + mb + 2)
+            # back to counts: p = (1 + c) / (1 + m). The "+1" lifts p by about
+            # 1/(m+1), which differs between runs with different m, so the
+            # comparison is made on c/m.
+            ca = pa * (ma + 1) - 1
+            cb = pb * (mb + 1) - 1
+            require(ca.denominator == 1 and cb.denominator == 1 and 0 <= ca <= ma
+                    and 0 <= cb <= mb, "p-value is not (1+c)/(1+m)")
+            pooled = (ca + cb) / (ma + mb)
             v = pooled * (1 - pooled) * (Fraction(1, ma) + Fraction(1, mb))
             if v == 0:
                 continue
-            d = pa - pb
+            d = ca / ma - cb / mb
             tot_d += d
             tot_v += v
             chi += d * d / v
@@ -1348,7 +1357,8 @@ def run(draws, seed):
         used, z2, disp, mean_d = shift_test(rows_)
         if z2 > 16:
             shift_ok = False
-        note("INFO", "E6 %s: %d networks with a non-degenerate p; mean difference %s; |z| of "
+        note("INFO", "E6 %s: %d networks with a non-degenerate tail share; mean difference %s; "
+                     "|z| of "
                      "the summed difference %s; dispersion (chi-square per network, 1 = pure "
                      "binomial noise) %s"
              % (label, used, dec(mean_d, 4), z_text(z2), dec(disp, 2)))
@@ -1366,7 +1376,8 @@ def run(draws, seed):
     bc = {}
     for n in focus:
         net = nets[n]
-        null4 = n2_besag_clifford(net["masks"], net["cols"], bc_draws, rng_for(n, "N2-besag-clifford"))
+        null4 = n2_besag_clifford(net["masks"], net["cols"], bc_draws,
+                                  rng_for(n, "N2-besag-clifford"))
         bc[n] = tails(obs_scaled[n], null4)
     t_bc = ms_since(t0)
     bc_low = [n for n in focus if bc[n][1] <= ONE_20]

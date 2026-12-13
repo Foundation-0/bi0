@@ -67,3 +67,19 @@ say enough. They are listed so that the next plan does not repeat them.
    the data, and both of its p-values under that null are 1. It is
    uninformative under that null and is not among the 26 networks counted
    in W3.
+4. **The independent check agrees, and lists what the plan left open.**
+   `../verification/checks/check_003_mutualistic_webs_cleanroom.py`
+   reproduced the kept list, every nestedness fraction and the three
+   scores. It had to choose a reading in twelve places where the plan was
+   silent; each is printed by the script. Three matter for anyone
+   repeating the study:
+   - the NODF average is over all pairs of rows and all pairs of columns,
+     not only pairs of unequal degree;
+   - a curveball "trade" that changes nothing still counts as a trade
+     (counting only trades that change something gives a biased sampler,
+     which the check demonstrates on a small case);
+   - random networks with an empty row or column are kept and scored 0.
+   All three readings match what the analysis script did.
+5. **The W3 margin is thin.** A miss needs 23 of 149; the run found 26;
+   independent samplers and seeds give 25 to 29. With only 99 random
+   networks per test, one valid sampler landed exactly on 23.
