@@ -1,0 +1,39 @@
+name: Order-1 Schmitt-PAC and factorial sieve certificates
+
+on:
+  push:
+    paths:
+      - 'studies/order1-periodic-trace-schmitt/**'
+      - '.github/workflows/order1-schmitt-ci.yml'
+  pull_request:
+    paths:
+      - 'studies/order1-periodic-trace-schmitt/**'
+      - '.github/workflows/order1-schmitt-ci.yml'
+
+permissions:
+  contents: read
+
+env:
+  CUDA_VISIBLE_DEVICES: ""
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install verified Lean distribution
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          archive=lean-4.36.0-linux.tar.zst
+          curl -fL --retry 3 -o "$archive" "https://github.com/leanprover/lean4/releases/download/v4.36.0/$archive"
+          echo "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  $archive" | sha256sum --check -
+          tar --zstd -xf "$archive"
+          echo "$RUNNER_TEMP/lean-4.36.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Verify certificates and replay proofs
+        run: bash studies/order1-periodic-trace-schmitt/check.sh
