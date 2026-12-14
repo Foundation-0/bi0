@@ -1,0 +1,9 @@
+name = "order1_schmitt"
+version = "1.0.0"
+defaultTargets = ["Order1Schmitt", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "Order1Schmitt"
+
+[[lean_lib]]
+name = "VerifyAxioms"
