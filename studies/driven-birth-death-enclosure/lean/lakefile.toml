@@ -1,0 +1,5 @@
+name = "DrivenBirthDeathEnclosure"
+defaultTargets = ["DrivenBirthDeathEnclosure"]
+
+[[lean_lib]]
+name = "DrivenBirthDeathEnclosure"
