@@ -1,0 +1,2471 @@
+{
+  "all_checks_passed": true,
+  "rings": [
+    {
+      "birth": [
+        "1",
+        "1"
+      ],
+      "death": [
+        "1",
+        "2"
+      ],
+      "m": 0,
+      "mode": "poisson",
+      "runs": [
+        {
+          "J": "0",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 1,
+              "lower": "1/2",
+              "tail": "3/5",
+              "upper": "3/5"
+            },
+            {
+              "chernoff_upper": "37/125",
+              "correction": "0",
+              "k": 2,
+              "lower": "1/5",
+              "tail": "1/5",
+              "upper": "1/5"
+            }
+          ],
+          "cycle_difference": "0",
+          "delta": "0",
+          "exp_A": "undefined",
+          "gamma": "0",
+          "pi": [
+            "2/5",
+            "2/5",
+            "1/5"
+          ],
+          "trees": [
+            "2",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "J": "1/8",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "7/8",
+              "correction": "1/4",
+              "k": 1,
+              "lower": "3/7",
+              "tail": "1/2",
+              "upper": "1/2"
+            },
+            {
+              "chernoff_upper": "11/50",
+              "correction": "1/8",
+              "k": 2,
+              "lower": "1/8",
+              "tail": "1/8",
+              "upper": "1/8"
+            }
+          ],
+          "cycle_difference": "1",
+          "delta": "0",
+          "exp_A": "+infinity",
+          "gamma": "1",
+          "pi": [
+            "1/2",
+            "3/8",
+            "1/8"
+          ],
+          "trees": [
+            "4",
+            "3",
+            "1"
+          ]
+        },
+        {
+          "J": "3/14",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "16/21",
+              "correction": "3/7",
+              "k": 1,
+              "lower": "5/13",
+              "tail": "3/7",
+              "upper": "3/7"
+            },
+            {
+              "chernoff_upper": "29/175",
+              "correction": "3/14",
+              "k": 2,
+              "lower": "1/14",
+              "tail": "1/14",
+              "upper": "1/14"
+            }
+          ],
+          "cycle_difference": "3",
+          "delta": "0",
+          "exp_A": "+infinity",
+          "gamma": "3",
+          "pi": [
+            "4/7",
+            "5/14",
+            "1/14"
+          ],
+          "trees": [
+            "8",
+            "5",
+            "1"
+          ]
+        },
+        {
+          "J": "-2/9",
+          "broken_cuts": [
+            1,
+            2
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-4/9",
+              "k": 1,
+              "lower": "2/3",
+              "tail": "7/9",
+              "upper": "7/9"
+            },
+            {
+              "chernoff_upper": "97/225",
+              "correction": "-2/9",
+              "k": 2,
+              "lower": "1/3",
+              "tail": "1/3",
+              "upper": "1/3"
+            }
+          ],
+          "cycle_difference": "-2",
+          "delta": "1",
+          "exp_A": "0",
+          "gamma": "0",
+          "pi": [
+            "2/9",
+            "4/9",
+            "1/3"
+          ],
+          "trees": [
+            "2",
+            "4",
+            "3"
+          ]
+        },
+        {
+          "J": "-6/17",
+          "broken_cuts": [
+            1,
+            2
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-12/17",
+              "k": 1,
+              "lower": "4/5",
+              "tail": "15/17",
+              "upper": "15/17"
+            },
+            {
+              "chernoff_upper": "217/425",
+              "correction": "-6/17",
+              "k": 2,
+              "lower": "7/17",
+              "tail": "7/17",
+              "upper": "7/17"
+            }
+          ],
+          "cycle_difference": "-6",
+          "delta": "3",
+          "exp_A": "0",
+          "gamma": "0",
+          "pi": [
+            "2/17",
+            "8/17",
+            "7/17"
+          ],
+          "trees": [
+            "2",
+            "8",
+            "7"
+          ]
+        },
+        {
+          "J": "0",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 1,
+              "lower": "1/2",
+              "tail": "3/5",
+              "upper": "3/5"
+            },
+            {
+              "chernoff_upper": "37/125",
+              "correction": "0",
+              "k": 2,
+              "lower": "1/5",
+              "tail": "1/5",
+              "upper": "1/5"
+            }
+          ],
+          "cycle_difference": "0",
+          "delta": "1/2",
+          "exp_A": "1",
+          "gamma": "1",
+          "pi": [
+            "2/5",
+            "2/5",
+            "1/5"
+          ],
+          "trees": [
+            "4",
+            "4",
+            "2"
+          ]
+        },
+        {
+          "J": "1/13",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "12/13",
+              "correction": "2/13",
+              "k": 1,
+              "lower": "5/11",
+              "tail": "7/13",
+              "upper": "7/13"
+            },
+            {
+              "chernoff_upper": "81/325",
+              "correction": "1/13",
+              "k": 2,
+              "lower": "2/13",
+              "tail": "2/13",
+              "upper": "2/13"
+            }
+          ],
+          "cycle_difference": "1",
+          "delta": "1/2",
+          "exp_A": "2",
+          "gamma": "2",
+          "pi": [
+            "6/13",
+            "5/13",
+            "2/13"
+          ],
+          "trees": [
+            "6",
+            "5",
+            "2"
+          ]
+        },
+        {
+          "J": "-1/12",
+          "broken_cuts": [
+            1,
+            2
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-1/6",
+              "k": 1,
+              "lower": "5/9",
+              "tail": "2/3",
+              "upper": "2/3"
+            },
+            {
+              "chernoff_upper": "26/75",
+              "correction": "-1/12",
+              "k": 2,
+              "lower": "1/4",
+              "tail": "1/4",
+              "upper": "1/4"
+            }
+          ],
+          "cycle_difference": "-1",
+          "delta": "1",
+          "exp_A": "1/2",
+          "gamma": "1",
+          "pi": [
+            "1/3",
+            "5/12",
+            "1/4"
+          ],
+          "trees": [
+            "4",
+            "5",
+            "3"
+          ]
+        }
+      ],
+      "scale": "1",
+      "weights": [
+        "1",
+        "1",
+        "1/2"
+      ]
+    },
+    {
+      "birth": [
+        "1",
+        "1",
+        "1"
+      ],
+      "death": [
+        "1",
+        "2",
+        "3"
+      ],
+      "m": 0,
+      "mode": "poisson",
+      "runs": [
+        {
+          "J": "0",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 1,
+              "lower": "1/2",
+              "tail": "5/8",
+              "upper": "5/8"
+            },
+            {
+              "chernoff_upper": "13/24",
+              "correction": "0",
+              "k": 2,
+              "lower": "1/5",
+              "tail": "1/4",
+              "upper": "1/4"
+            },
+            {
+              "chernoff_upper": "269/2744",
+              "correction": "0",
+              "k": 3,
+              "lower": "1/16",
+              "tail": "1/16",
+              "upper": "1/16"
+            }
+          ],
+          "cycle_difference": "0",
+          "delta": "0",
+          "exp_A": "undefined",
+          "gamma": "0",
+          "pi": [
+            "3/8",
+            "3/8",
+            "3/16",
+            "1/16"
+          ],
+          "trees": [
+            "6",
+            "6",
+            "3",
+            "1"
+          ]
+        },
+        {
+          "J": "1/24",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "1/9",
+              "k": 1,
+              "lower": "9/19",
+              "tail": "7/12",
+              "upper": "7/12"
+            },
+            {
+              "chernoff_upper": "29/64",
+              "correction": "5/72",
+              "k": 2,
+              "lower": "4/23",
+              "tail": "5/24",
+              "upper": "5/24"
+            },
+            {
+              "chernoff_upper": "51/686",
+              "correction": "1/36",
+              "k": 3,
+              "lower": "1/24",
+              "tail": "1/24",
+              "upper": "1/24"
+            }
+          ],
+          "cycle_difference": "1",
+          "delta": "0",
+          "exp_A": "+infinity",
+          "gamma": "1",
+          "pi": [
+            "5/12",
+            "3/8",
+            "1/6",
+            "1/24"
+          ],
+          "trees": [
+            "10",
+            "9",
+            "4",
+            "1"
+          ]
+        },
+        {
+          "J": "3/40",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "1/5",
+              "k": 1,
+              "lower": "5/11",
+              "tail": "11/20",
+              "upper": "11/20"
+            },
+            {
+              "chernoff_upper": "46/125",
+              "correction": "1/8",
+              "k": 2,
+              "lower": "2/13",
+              "tail": "7/40",
+              "upper": "7/40"
+            },
+            {
+              "chernoff_upper": "19/343",
+              "correction": "1/20",
+              "k": 3,
+              "lower": "1/40",
+              "tail": "1/40",
+              "upper": "1/40"
+            }
+          ],
+          "cycle_difference": "3",
+          "delta": "0",
+          "exp_A": "+infinity",
+          "gamma": "3",
+          "pi": [
+            "9/20",
+            "3/8",
+            "3/20",
+            "1/40"
+          ],
+          "trees": [
+            "18",
+            "15",
+            "6",
+            "1"
+          ]
+        },
+        {
+          "J": "-3/16",
+          "broken_cuts": [
+            1,
+            2,
+            3
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-1/2",
+              "k": 1,
+              "lower": "2/3",
+              "tail": "13/16",
+              "upper": "13/16"
+            },
+            {
+              "chernoff_upper": "53/64",
+              "correction": "-5/16",
+              "k": 2,
+              "lower": "1/3",
+              "tail": "7/16",
+              "upper": "7/16"
+            },
+            {
+              "chernoff_upper": "1123/5488",
+              "correction": "-1/8",
+              "k": 3,
+              "lower": "5/32",
+              "tail": "5/32",
+              "upper": "5/32"
+            }
+          ],
+          "cycle_difference": "-6",
+          "delta": "1",
+          "exp_A": "0",
+          "gamma": "0",
+          "pi": [
+            "3/16",
+            "3/8",
+            "9/32",
+            "5/32"
+          ],
+          "trees": [
+            "6",
+            "12",
+            "9",
+            "5"
+          ]
+        },
+        {
+          "J": "-9/32",
+          "broken_cuts": [
+            1,
+            2,
+            3
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-3/4",
+              "k": 1,
+              "lower": "4/5",
+              "tail": "29/32",
+              "upper": "29/32"
+            },
+            {
+              "chernoff_upper": "121/128",
+              "correction": "-15/32",
+              "k": 2,
+              "lower": "7/17",
+              "tail": "17/32",
+              "upper": "17/32"
+            },
+            {
+              "chernoff_upper": "2831/10976",
+              "correction": "-3/16",
+              "k": 3,
+              "lower": "13/64",
+              "tail": "13/64",
+              "upper": "13/64"
+            }
+          ],
+          "cycle_difference": "-18",
+          "delta": "3",
+          "exp_A": "0",
+          "gamma": "0",
+          "pi": [
+            "3/32",
+            "3/8",
+            "21/64",
+            "13/64"
+          ],
+          "trees": [
+            "6",
+            "24",
+            "21",
+            "13"
+          ]
+        },
+        {
+          "J": "0",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 1,
+              "lower": "1/2",
+              "tail": "5/8",
+              "upper": "5/8"
+            },
+            {
+              "chernoff_upper": "13/24",
+              "correction": "0",
+              "k": 2,
+              "lower": "1/5",
+              "tail": "1/4",
+              "upper": "1/4"
+            },
+            {
+              "chernoff_upper": "269/2744",
+              "correction": "0",
+              "k": 3,
+              "lower": "1/16",
+              "tail": "1/16",
+              "upper": "1/16"
+            }
+          ],
+          "cycle_difference": "0",
+          "delta": "1/6",
+          "exp_A": "1",
+          "gamma": "1",
+          "pi": [
+            "3/8",
+            "3/8",
+            "3/16",
+            "1/16"
+          ],
+          "trees": [
+            "10",
+            "10",
+            "5",
+            "5/3"
+          ]
+        },
+        {
+          "J": "3/104",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "1/13",
+              "k": 1,
+              "lower": "13/27",
+              "tail": "31/52",
+              "upper": "31/52"
+            },
+            {
+              "chernoff_upper": "31/64",
+              "correction": "5/104",
+              "k": 2,
+              "lower": "2/11",
+              "tail": "23/104",
+              "upper": "23/104"
+            },
+            {
+              "chernoff_upper": "4/49",
+              "correction": "1/52",
+              "k": 3,
+              "lower": "5/104",
+              "tail": "5/104",
+              "upper": "5/104"
+            }
+          ],
+          "cycle_difference": "1",
+          "delta": "1/6",
+          "exp_A": "2",
+          "gamma": "2",
+          "pi": [
+            "21/52",
+            "3/8",
+            "9/52",
+            "5/104"
+          ],
+          "trees": [
+            "14",
+            "13",
+            "6",
+            "5/3"
+          ]
+        },
+        {
+          "J": "-3/88",
+          "broken_cuts": [
+            1,
+            2,
+            3
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-1/11",
+              "k": 1,
+              "lower": "11/21",
+              "tail": "29/44",
+              "upper": "29/44"
+            },
+            {
+              "chernoff_upper": "20/33",
+              "correction": "-5/88",
+              "k": 2,
+              "lower": "2/9",
+              "tail": "25/88",
+              "upper": "25/88"
+            },
+            {
+              "chernoff_upper": "443/3773",
+              "correction": "-1/44",
+              "k": 3,
+              "lower": "7/88",
+              "tail": "7/88",
+              "upper": "7/88"
+            }
+          ],
+          "cycle_difference": "-1",
+          "delta": "1/3",
+          "exp_A": "1/2",
+          "gamma": "1",
+          "pi": [
+            "15/44",
+            "3/8",
+            "9/44",
+            "7/88"
+          ],
+          "trees": [
+            "10",
+            "11",
+            "6",
+            "7/3"
+          ]
+        }
+      ],
+      "scale": "1",
+      "weights": [
+        "1",
+        "1",
+        "1/2",
+        "1/6"
+      ]
+    },
+    {
+      "birth": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "death": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "m": 0,
+      "mode": "poisson",
+      "runs": [
+        {
+          "J": "0",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 1,
+              "lower": "1/2",
+              "tail": "1237/1957",
+              "upper": "1237/1957"
+            },
+            {
+              "chernoff_upper": "1324/1957",
+              "correction": "0",
+              "k": 2,
+              "lower": "1/5",
+              "tail": "517/1957",
+              "upper": "517/1957"
+            },
+            {
+              "chernoff_upper": "1553/5871",
+              "correction": "0",
+              "k": 3,
+              "lower": "1/16",
+              "tail": "157/1957",
+              "upper": "157/1957"
+            },
+            {
+              "chernoff_upper": "16289/244625",
+              "correction": "0",
+              "k": 4,
+              "lower": "1/65",
+              "tail": "37/1957",
+              "upper": "37/1957"
+            },
+            {
+              "chernoff_upper": "7055/675783",
+              "correction": "0",
+              "k": 5,
+              "lower": "1/326",
+              "tail": "7/1957",
+              "upper": "7/1957"
+            },
+            {
+              "chernoff_upper": "8245957/9446065213",
+              "correction": "0",
+              "k": 6,
+              "lower": "1/1957",
+              "tail": "1/1957",
+              "upper": "1/1957"
+            }
+          ],
+          "cycle_difference": "0",
+          "delta": "0",
+          "exp_A": "undefined",
+          "gamma": "0",
+          "pi": [
+            "720/1957",
+            "720/1957",
+            "360/1957",
+            "120/1957",
+            "30/1957",
+            "6/1957",
+            "1/1957"
+          ],
+          "trees": [
+            "720",
+            "720",
+            "360",
+            "120",
+            "30",
+            "6",
+            "1"
+          ]
+        },
+        {
+          "J": "1/2372",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "1289/853920",
+              "k": 1,
+              "lower": "873/1747",
+              "tail": "749/1186",
+              "upper": "749/1186"
+            },
+            {
+              "chernoff_upper": "1597/2372",
+              "correction": "929/853920",
+              "k": 2,
+              "lower": "436/2183",
+              "tail": "625/2372",
+              "upper": "625/2372"
+            },
+            {
+              "chernoff_upper": "8339/32022",
+              "correction": "569/853920",
+              "k": 3,
+              "lower": "145/2328",
+              "tail": "189/2372",
+              "upper": "189/2372"
+            },
+            {
+              "chernoff_upper": "23566/370625",
+              "correction": "329/853920",
+              "k": 4,
+              "lower": "3/197",
+              "tail": "11/593",
+              "upper": "11/593"
+            },
+            {
+              "chernoff_upper": "332683/35016057",
+              "correction": "179/853920",
+              "k": 5,
+              "lower": "7/2371",
+              "tail": "2/593",
+              "upper": "2/593"
+            },
+            {
+              "chernoff_upper": "2214632/2862297737",
+              "correction": "77/853920",
+              "k": 6,
+              "lower": "1/2372",
+              "tail": "1/2372",
+              "upper": "1/2372"
+            }
+          ],
+          "cycle_difference": "1",
+          "delta": "0",
+          "exp_A": "+infinity",
+          "gamma": "1",
+          "pi": [
+            "437/1186",
+            "873/2372",
+            "109/593",
+            "145/2372",
+            "9/593",
+            "7/2372",
+            "1/2372"
+          ],
+          "trees": [
+            "874",
+            "873",
+            "436",
+            "145",
+            "36",
+            "7",
+            "1"
+          ]
+        },
+        {
+          "J": "3/3202",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "1289/384240",
+              "k": 1,
+              "lower": "393/787",
+              "tail": "1010/1601",
+              "upper": "1010/1601"
+            },
+            {
+              "chernoff_upper": "2143/3202",
+              "correction": "929/384240",
+              "k": 2,
+              "lower": "196/983",
+              "tail": "841/3202",
+              "upper": "841/3202"
+            },
+            {
+              "chernoff_upper": "3680/14409",
+              "correction": "569/384240",
+              "k": 3,
+              "lower": "65/1048",
+              "tail": "253/3202",
+              "upper": "253/3202"
+            },
+            {
+              "chernoff_upper": "59951/1000625",
+              "correction": "329/384240",
+              "k": 4,
+              "lower": "2/133",
+              "tail": "29/1601",
+              "upper": "29/1601"
+            },
+            {
+              "chernoff_upper": "661693/80050000",
+              "correction": "179/384240",
+              "k": 5,
+              "lower": "3/1067",
+              "tail": "5/1601",
+              "upper": "5/1601"
+            },
+            {
+              "chernoff_upper": "5041835/7727721209",
+              "correction": "77/384240",
+              "k": 6,
+              "lower": "1/3202",
+              "tail": "1/3202",
+              "upper": "1/3202"
+            }
+          ],
+          "cycle_difference": "3",
+          "delta": "0",
+          "exp_A": "+infinity",
+          "gamma": "3",
+          "pi": [
+            "591/1601",
+            "1179/3202",
+            "294/1601",
+            "195/3202",
+            "24/1601",
+            "9/3202",
+            "1/3202"
+          ],
+          "trees": [
+            "1182",
+            "1179",
+            "588",
+            "195",
+            "48",
+            "9",
+            "1"
+          ]
+        },
+        {
+          "J": "-144/907",
+          "broken_cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-2578/4535",
+              "k": 1,
+              "lower": "2/3",
+              "tail": "763/907",
+              "upper": "763/907"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "-1858/4535",
+              "k": 2,
+              "lower": "1/3",
+              "tail": "475/907",
+              "upper": "475/907"
+            },
+            {
+              "chernoff_upper": "866/907",
+              "correction": "-1138/4535",
+              "k": 3,
+              "lower": "5/32",
+              "tail": "259/907",
+              "upper": "259/907"
+            },
+            {
+              "chernoff_upper": "433/907",
+              "correction": "-658/4535",
+              "k": 4,
+              "lower": "11/139",
+              "tail": "139/907",
+              "upper": "139/907"
+            },
+            {
+              "chernoff_upper": "4927/24489",
+              "correction": "-358/4535",
+              "k": 5,
+              "lower": "7/146",
+              "tail": "73/907",
+              "upper": "73/907"
+            },
+            {
+              "chernoff_upper": "167414443/4377915763",
+              "correction": "-154/4535",
+              "k": 6,
+              "lower": "31/907",
+              "tail": "31/907",
+              "upper": "31/907"
+            }
+          ],
+          "cycle_difference": "-720",
+          "delta": "1",
+          "exp_A": "0",
+          "gamma": "0",
+          "pi": [
+            "144/907",
+            "288/907",
+            "216/907",
+            "120/907",
+            "66/907",
+            "42/907",
+            "31/907"
+          ],
+          "trees": [
+            "720",
+            "1440",
+            "1080",
+            "600",
+            "330",
+            "210",
+            "155"
+          ]
+        },
+        {
+          "J": "-2160/9691",
+          "broken_cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-7734/9691",
+              "k": 1,
+              "lower": "4/5",
+              "tail": "8971/9691",
+              "upper": "8971/9691"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "-5574/9691",
+              "k": 2,
+              "lower": "7/17",
+              "tail": "6091/9691",
+              "upper": "6091/9691"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "-3414/9691",
+              "k": 3,
+              "lower": "13/64",
+              "tail": "3571/9691",
+              "upper": "3571/9691"
+            },
+            {
+              "chernoff_upper": "5833/9691",
+              "correction": "-1974/9691",
+              "k": 4,
+              "lower": "31/287",
+              "tail": "2011/9691",
+              "upper": "2011/9691"
+            },
+            {
+              "chernoff_upper": "70799/261657",
+              "correction": "-1074/9691",
+              "k": 5,
+              "lower": "103/1538",
+              "tail": "1081/9691",
+              "upper": "1081/9691"
+            },
+            {
+              "chernoff_upper": "2494724731/46776606019",
+              "correction": "-42/881",
+              "k": 6,
+              "lower": "463/9691",
+              "tail": "463/9691",
+              "upper": "463/9691"
+            }
+          ],
+          "cycle_difference": "-2160",
+          "delta": "3",
+          "exp_A": "0",
+          "gamma": "0",
+          "pi": [
+            "720/9691",
+            "2880/9691",
+            "2520/9691",
+            "1560/9691",
+            "930/9691",
+            "618/9691",
+            "463/9691"
+          ],
+          "trees": [
+            "720",
+            "2880",
+            "2520",
+            "1560",
+            "930",
+            "618",
+            "463"
+          ]
+        },
+        {
+          "J": "0",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 1,
+              "lower": "1/2",
+              "tail": "1237/1957",
+              "upper": "1237/1957"
+            },
+            {
+              "chernoff_upper": "1324/1957",
+              "correction": "0",
+              "k": 2,
+              "lower": "1/5",
+              "tail": "517/1957",
+              "upper": "517/1957"
+            },
+            {
+              "chernoff_upper": "1553/5871",
+              "correction": "0",
+              "k": 3,
+              "lower": "1/16",
+              "tail": "157/1957",
+              "upper": "157/1957"
+            },
+            {
+              "chernoff_upper": "16289/244625",
+              "correction": "0",
+              "k": 4,
+              "lower": "1/65",
+              "tail": "37/1957",
+              "upper": "37/1957"
+            },
+            {
+              "chernoff_upper": "7055/675783",
+              "correction": "0",
+              "k": 5,
+              "lower": "1/326",
+              "tail": "7/1957",
+              "upper": "7/1957"
+            },
+            {
+              "chernoff_upper": "8245957/9446065213",
+              "correction": "0",
+              "k": 6,
+              "lower": "1/1957",
+              "tail": "1/1957",
+              "upper": "1/1957"
+            }
+          ],
+          "cycle_difference": "0",
+          "delta": "1/720",
+          "exp_A": "1",
+          "gamma": "1",
+          "pi": [
+            "720/1957",
+            "720/1957",
+            "360/1957",
+            "120/1957",
+            "30/1957",
+            "6/1957",
+            "1/1957"
+          ],
+          "trees": [
+            "874",
+            "874",
+            "437",
+            "437/3",
+            "437/12",
+            "437/60",
+            "437/360"
+          ]
+        },
+        {
+          "J": "360/1004609",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "1289/1004609",
+              "k": 1,
+              "lower": "1027/2055",
+              "tail": "634529/1004609",
+              "upper": "634529/1004609"
+            },
+            {
+              "chernoff_upper": "676868/1004609",
+              "correction": "929/1004609",
+              "k": 2,
+              "lower": "171/856",
+              "tail": "264809/1004609",
+              "upper": "264809/1004609"
+            },
+            {
+              "chernoff_upper": "786701/3013827",
+              "correction": "569/1004609",
+              "k": 3,
+              "lower": "64/1027",
+              "tail": "80129/1004609",
+              "upper": "80129/1004609"
+            },
+            {
+              "chernoff_upper": "8041261/125576125",
+              "correction": "329/1004609",
+              "k": 4,
+              "lower": "509/33373",
+              "tail": "18689/1004609",
+              "upper": "18689/1004609"
+            },
+            {
+              "chernoff_upper": "63550745/6591239649",
+              "correction": "179/1004609",
+              "k": 5,
+              "lower": "497/167362",
+              "tail": "3419/1004609",
+              "upper": "3419/1004609"
+            },
+            {
+              "chernoff_upper": "3824008769/4849055762681",
+              "correction": "77/1004609",
+              "k": 6,
+              "lower": "437/1004609",
+              "tail": "437/1004609",
+              "upper": "437/1004609"
+            }
+          ],
+          "cycle_difference": "1",
+          "delta": "1/720",
+          "exp_A": "2",
+          "gamma": "2",
+          "pi": [
+            "370080/1004609",
+            "369720/1004609",
+            "184680/1004609",
+            "61440/1004609",
+            "15270/1004609",
+            "2982/1004609",
+            "437/1004609"
+          ],
+          "trees": [
+            "1028",
+            "1027",
+            "513",
+            "512/3",
+            "509/12",
+            "497/60",
+            "437/360"
+          ]
+        },
+        {
+          "J": "-180/428249",
+          "broken_cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-1289/856498",
+              "k": 1,
+              "lower": "875/1749",
+              "tail": "270929/428249",
+              "upper": "270929/428249"
+            },
+            {
+              "chernoff_upper": "291128/428249",
+              "correction": "-929/856498",
+              "k": 2,
+              "lower": "146/729",
+              "tail": "113429/428249",
+              "upper": "113429/428249"
+            },
+            {
+              "chernoff_upper": "345101/1284747",
+              "correction": "-569/856498",
+              "k": 3,
+              "lower": "439/7000",
+              "tail": "34589/428249",
+              "upper": "34589/428249"
+            },
+            {
+              "chernoff_upper": "3724789/53531125",
+              "correction": "-329/856498",
+              "k": 4,
+              "lower": "221/14221",
+              "tail": "8249/428249",
+              "upper": "8249/428249"
+            },
+            {
+              "chernoff_upper": "19888333/1754107904",
+              "correction": "-179/856498",
+              "k": 5,
+              "lower": "227/71332",
+              "tail": "1619/428249",
+              "upper": "1619/428249"
+            },
+            {
+              "chernoff_upper": "2008948169/2067076127441",
+              "correction": "-77/856498",
+              "k": 6,
+              "lower": "257/428249",
+              "tail": "257/428249",
+              "upper": "257/428249"
+            }
+          ],
+          "cycle_difference": "-1",
+          "delta": "1/360",
+          "exp_A": "1/2",
+          "gamma": "1",
+          "pi": [
+            "157320/428249",
+            "157500/428249",
+            "78840/428249",
+            "26340/428249",
+            "6630/428249",
+            "1362/428249",
+            "257/428249"
+          ],
+          "trees": [
+            "874",
+            "875",
+            "438",
+            "439/3",
+            "221/6",
+            "227/30",
+            "257/180"
+          ]
+        }
+      ],
+      "scale": "1",
+      "weights": [
+        "1",
+        "1",
+        "1/2",
+        "1/6",
+        "1/24",
+        "1/120",
+        "1/720"
+      ]
+    },
+    {
+      "birth": [
+        "2",
+        "1",
+        "1",
+        "1"
+      ],
+      "death": [
+        "1",
+        "3",
+        "4",
+        "3"
+      ],
+      "m": 1,
+      "mode": "geometric",
+      "runs": [
+        {
+          "J": "0",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 1,
+              "lower": "2/3",
+              "tail": "26/35",
+              "upper": "15/19"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 2,
+              "lower": "2/11",
+              "tail": "8/35",
+              "upper": "7/19"
+            },
+            {
+              "chernoff_upper": "199/420",
+              "correction": "0",
+              "k": 3,
+              "lower": "1/23",
+              "tail": "2/35",
+              "upper": "9/53"
+            },
+            {
+              "chernoff_upper": "8419/102060",
+              "correction": "0",
+              "k": 4,
+              "lower": "1/70",
+              "tail": "1/70",
+              "upper": "3/49"
+            }
+          ],
+          "cycle_difference": "0",
+          "delta": "0",
+          "exp_A": "undefined",
+          "gamma": "0",
+          "pi": [
+            "9/35",
+            "18/35",
+            "6/35",
+            "3/70",
+            "1/70"
+          ],
+          "trees": [
+            "36",
+            "72",
+            "24",
+            "6",
+            "2"
+          ]
+        },
+        {
+          "J": "2/201",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "31/2412",
+              "k": 1,
+              "lower": "104/157",
+              "tail": "148/201",
+              "upper": "2309/2945"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "31/2412",
+              "k": 2,
+              "lower": "34/191",
+              "tail": "44/201",
+              "upper": "1061/2945"
+            },
+            {
+              "chernoff_upper": "9887/21708",
+              "correction": "23/2412",
+              "k": 3,
+              "lower": "8/199",
+              "tail": "10/201",
+              "upper": "445/2737"
+            },
+            {
+              "chernoff_upper": "406715/5275044",
+              "correction": "13/2412",
+              "k": 4,
+              "lower": "2/201",
+              "tail": "2/201",
+              "upper": "143/2531"
+            }
+          ],
+          "cycle_difference": "2",
+          "delta": "0",
+          "exp_A": "+infinity",
+          "gamma": "1",
+          "pi": [
+            "53/201",
+            "104/201",
+            "34/201",
+            "8/201",
+            "2/201"
+          ],
+          "trees": [
+            "53",
+            "104",
+            "34",
+            "8",
+            "2"
+          ]
+        },
+        {
+          "J": "6/323",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "31/1292",
+              "k": 1,
+              "lower": "56/85",
+              "tail": "236/323",
+              "upper": "1229/1577"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "31/1292",
+              "k": 2,
+              "lower": "18/103",
+              "tail": "4/19",
+              "upper": "557/1577"
+            },
+            {
+              "chernoff_upper": "269/612",
+              "correction": "23/1292",
+              "k": 3,
+              "lower": "4/107",
+              "tail": "14/323",
+              "upper": "229/1465"
+            },
+            {
+              "chernoff_upper": "204659/2825604",
+              "correction": "13/1292",
+              "k": 4,
+              "lower": "2/323",
+              "tail": "2/323",
+              "upper": "71/1355"
+            }
+          ],
+          "cycle_difference": "6",
+          "delta": "0",
+          "exp_A": "+infinity",
+          "gamma": "3",
+          "pi": [
+            "87/323",
+            "168/323",
+            "54/323",
+            "12/323",
+            "2/323"
+          ],
+          "trees": [
+            "87",
+            "168",
+            "54",
+            "12",
+            "2"
+          ]
+        },
+        {
+          "J": "-9/58",
+          "broken_cuts": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-93/464",
+              "k": 1,
+              "lower": "3/4",
+              "tail": "49/58",
+              "upper": "83/95"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "-93/464",
+              "k": 2,
+              "lower": "1/4",
+              "tail": "11/29",
+              "upper": "47/95"
+            },
+            {
+              "chernoff_upper": "345/464",
+              "correction": "-69/464",
+              "k": 3,
+              "lower": "7/71",
+              "tail": "5/29",
+              "upper": "25/89"
+            },
+            {
+              "chernoff_upper": "28165/169128",
+              "correction": "-39/464",
+              "k": 4,
+              "lower": "19/232",
+              "tail": "19/232",
+              "upper": "11/82"
+            }
+          ],
+          "cycle_difference": "-36",
+          "delta": "1",
+          "exp_A": "0",
+          "gamma": "0",
+          "pi": [
+            "9/58",
+            "27/58",
+            "6/29",
+            "21/232",
+            "19/232"
+          ],
+          "trees": [
+            "36",
+            "108",
+            "48",
+            "21",
+            "19"
+          ]
+        },
+        {
+          "J": "-27/104",
+          "broken_cuts": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-279/832",
+              "k": 1,
+              "lower": "5/6",
+              "tail": "95/104",
+              "upper": "53/57"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "-279/832",
+              "k": 2,
+              "lower": "4/13",
+              "tail": "25/52",
+              "upper": "11/19"
+            },
+            {
+              "chernoff_upper": "729/832",
+              "correction": "-207/832",
+              "k": 3,
+              "lower": "17/121",
+              "tail": "1/4",
+              "upper": "57/161"
+            },
+            {
+              "chernoff_upper": "67657/303264",
+              "correction": "-9/64",
+              "k": 4,
+              "lower": "53/416",
+              "tail": "53/416",
+              "upper": "27/148"
+            }
+          ],
+          "cycle_difference": "-108",
+          "delta": "3",
+          "exp_A": "0",
+          "gamma": "0",
+          "pi": [
+            "9/104",
+            "45/104",
+            "3/13",
+            "51/416",
+            "53/416"
+          ],
+          "trees": [
+            "36",
+            "180",
+            "96",
+            "51",
+            "53"
+          ]
+        },
+        {
+          "J": "0",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 1,
+              "lower": "2/3",
+              "tail": "26/35",
+              "upper": "15/19"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 2,
+              "lower": "2/11",
+              "tail": "8/35",
+              "upper": "7/19"
+            },
+            {
+              "chernoff_upper": "199/420",
+              "correction": "0",
+              "k": 3,
+              "lower": "1/23",
+              "tail": "2/35",
+              "upper": "9/53"
+            },
+            {
+              "chernoff_upper": "8419/102060",
+              "correction": "0",
+              "k": 4,
+              "lower": "1/70",
+              "tail": "1/70",
+              "upper": "3/49"
+            }
+          ],
+          "cycle_difference": "0",
+          "delta": "1/18",
+          "exp_A": "1",
+          "gamma": "1",
+          "pi": [
+            "9/35",
+            "18/35",
+            "6/35",
+            "3/70",
+            "1/70"
+          ],
+          "trees": [
+            "53",
+            "106",
+            "106/3",
+            "53/6",
+            "53/18"
+          ]
+        },
+        {
+          "J": "9/1202",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "93/9616",
+              "k": 1,
+              "lower": "69/104",
+              "tail": "887/1202",
+              "upper": "1537/1957"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "93/9616",
+              "k": 2,
+              "lower": "17/95",
+              "tail": "133/601",
+              "upper": "709/1957"
+            },
+            {
+              "chernoff_upper": "6635/14424",
+              "correction": "69/9616",
+              "k": 3,
+              "lower": "13/317",
+              "tail": "31/601",
+              "upper": "299/1819"
+            },
+            {
+              "chernoff_upper": "274919/3505032",
+              "correction": "39/9616",
+              "k": 4,
+              "lower": "53/4808",
+              "tail": "53/4808",
+              "upper": "97/1682"
+            }
+          ],
+          "cycle_difference": "2",
+          "delta": "1/18",
+          "exp_A": "2",
+          "gamma": "2",
+          "pi": [
+            "315/1202",
+            "621/1202",
+            "102/601",
+            "195/4808",
+            "53/4808"
+          ],
+          "trees": [
+            "70",
+            "138",
+            "136/3",
+            "65/6",
+            "53/18"
+          ]
+        },
+        {
+          "J": "-18/1901",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-93/7604",
+              "k": 1,
+              "lower": "108/161",
+              "tail": "1424/1901",
+              "upper": "2461/3097"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "-93/7604",
+              "k": 2,
+              "lower": "110/593",
+              "tail": "452/1901",
+              "upper": "1165/3097"
+            },
+            {
+              "chernoff_upper": "11207/22812",
+              "correction": "-69/7604",
+              "k": 3,
+              "lower": "29/622",
+              "tail": "122/1901",
+              "upper": "509/2881"
+            },
+            {
+              "chernoff_upper": "485699/5543316",
+              "correction": "-39/7604",
+              "k": 4,
+              "lower": "35/1901",
+              "tail": "35/1901",
+              "upper": "175/2663"
+            }
+          ],
+          "cycle_difference": "-2",
+          "delta": "1/9",
+          "exp_A": "1/2",
+          "gamma": "1",
+          "pi": [
+            "477/1901",
+            "972/1901",
+            "330/1901",
+            "87/1901",
+            "35/1901"
+          ],
+          "trees": [
+            "53",
+            "108",
+            "110/3",
+            "29/3",
+            "35/9"
+          ]
+        }
+      ],
+      "scale": "1/2",
+      "weights": [
+        "1",
+        "2",
+        "2/3",
+        "1/6",
+        "1/18"
+      ]
+    },
+    {
+      "birth": [
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3"
+      ],
+      "death": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "m": 1,
+      "mode": "poisson",
+      "runs": [
+        {
+          "J": "0",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 1,
+              "lower": "2/5",
+              "tail": "3454/7099",
+              "upper": "15247/30607"
+            },
+            {
+              "chernoff_upper": "3447927/7269376",
+              "correction": "0",
+              "k": 2,
+              "lower": "2/17",
+              "tail": "1024/7099",
+              "upper": "5007/30607"
+            },
+            {
+              "chernoff_upper": "23300541/181734400",
+              "correction": "0",
+              "k": 3,
+              "lower": "4/157",
+              "tail": "214/7099",
+              "upper": "3501/90541"
+            },
+            {
+              "chernoff_upper": "1297901/65424384",
+              "correction": "0",
+              "k": 4,
+              "lower": "2/473",
+              "tail": "34/7099",
+              "upper": "5589/809429"
+            },
+            {
+              "chernoff_upper": "2151560151/1170740274176",
+              "correction": "0",
+              "k": 5,
+              "lower": "4/7099",
+              "tail": "4/7099",
+              "upper": "2187/2423947"
+            }
+          ],
+          "cycle_difference": "0",
+          "delta": "0",
+          "exp_A": "undefined",
+          "gamma": "0",
+          "pi": [
+            "3645/7099",
+            "2430/7099",
+            "810/7099",
+            "180/7099",
+            "30/7099",
+            "4/7099"
+          ],
+          "trees": [
+            "120",
+            "80",
+            "80/3",
+            "160/27",
+            "80/81",
+            "32/243"
+          ]
+        },
+        {
+          "J": "8/17651",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "11863/16944960",
+              "k": 1,
+              "lower": "2014/5039",
+              "tail": "8576/17651",
+              "upper": "137993753/277385753"
+            },
+            {
+              "chernoff_upper": "127182731/271119360",
+              "correction": "11863/16944960",
+              "k": 2,
+              "lower": "670/5709",
+              "tail": "2534/17651",
+              "upper": "45188633/277385753"
+            },
+            {
+              "chernoff_upper": "168591109/1355596800",
+              "correction": "8023/16944960",
+              "k": 3,
+              "lower": "148/5857",
+              "tail": "524/17651",
+              "upper": "10448153/273518873"
+            },
+            {
+              "chernoff_upper": "63099439/3388992000",
+              "correction": "79/297280",
+              "k": 4,
+              "lower": "24/5881",
+              "tail": "80/17651",
+              "upper": "601331/90564851"
+            },
+            {
+              "chernoff_upper": "6782128673/3969458549760",
+              "correction": "641/5648320",
+              "k": 5,
+              "lower": "8/17651",
+              "tail": "8/17651",
+              "upper": "71311/90403471"
+            }
+          ],
+          "cycle_difference": "32/243",
+          "delta": "0",
+          "exp_A": "+infinity",
+          "gamma": "1",
+          "pi": [
+            "9075/17651",
+            "318/929",
+            "2010/17651",
+            "444/17651",
+            "72/17651",
+            "8/17651"
+          ],
+          "trees": [
+            "12100/81",
+            "8056/81",
+            "2680/81",
+            "592/81",
+            "32/27",
+            "32/243"
+          ]
+        },
+        {
+          "J": "24/24557",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "11863/7858240",
+              "k": 1,
+              "lower": "934/2339",
+              "tail": "11912/24557",
+              "upper": "63893333/128635733"
+            },
+            {
+              "chernoff_upper": "58224191/125731840",
+              "correction": "11863/7858240",
+              "k": 2,
+              "lower": "310/2649",
+              "tail": "3506/24557",
+              "upper": "20854613/128635733"
+            },
+            {
+              "chernoff_upper": "15077789/125731840",
+              "correction": "8023/7858240",
+              "k": 3,
+              "lower": "68/2717",
+              "tail": "716/24557",
+              "upper": "4776533/126842453"
+            },
+            {
+              "chernoff_upper": "26881747/1571648000",
+              "correction": "4503/7858240",
+              "k": 4,
+              "lower": "32/8183",
+              "tail": "8/1889",
+              "upper": "24181/3818101"
+            },
+            {
+              "chernoff_upper": "31572212383/20249238563840",
+              "correction": "1923/7858240",
+              "k": 5,
+              "lower": "8/24557",
+              "tail": "8/24557",
+              "upper": "27571/41924531"
+            }
+          ],
+          "cycle_difference": "32/81",
+          "delta": "0",
+          "exp_A": "+infinity",
+          "gamma": "3",
+          "pi": [
+            "12645/24557",
+            "8406/24557",
+            "2790/24557",
+            "612/24557",
+            "96/24557",
+            "8/24557"
+          ],
+          "trees": [
+            "5620/27",
+            "3736/27",
+            "1240/27",
+            "272/27",
+            "128/81",
+            "32/243"
+          ]
+        },
+        {
+          "J": "-14580/71161",
+          "broken_cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-2882709/9108608",
+              "k": 1,
+              "lower": "5/8",
+              "tail": "56581/71161",
+              "upper": "41229/51469"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "-2882709/9108608",
+              "k": 2,
+              "lower": "19/67",
+              "tail": "32281/71161",
+              "upper": "72487/154407"
+            },
+            {
+              "chernoff_upper": "6472791/9108608",
+              "correction": "-1949589/9108608",
+              "k": 3,
+              "lower": "92/695",
+              "tail": "16891/71161",
+              "upper": "113781/456821"
+            },
+            {
+              "chernoff_upper": "11447703/36434432",
+              "correction": "-1094229/9108608",
+              "k": 4,
+              "lower": "67/901",
+              "tail": "8611/71161",
+              "upper": "514269/4072669"
+            },
+            {
+              "chernoff_upper": "353497727151/5867801708032",
+              "correction": "-467289/9108608",
+              "k": 5,
+              "lower": "3586/71161",
+              "tail": "3586/71161",
+              "upper": "633987/12166787"
+            }
+          ],
+          "cycle_difference": "-120",
+          "delta": "1",
+          "exp_A": "0",
+          "gamma": "0",
+          "pi": [
+            "14580/71161",
+            "24300/71161",
+            "15390/71161",
+            "8280/71161",
+            "5025/71161",
+            "3586/71161"
+          ],
+          "trees": [
+            "120",
+            "200",
+            "380/3",
+            "1840/27",
+            "3350/81",
+            "7172/243"
+          ]
+        },
+        {
+          "J": "-43740/156691",
+          "broken_cuts": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-8648127/20056448",
+              "k": 1,
+              "lower": "11/14",
+              "tail": "142111/156691",
+              "upper": "310073/340793"
+            },
+            {
+              "chernoff_upper": "1",
+              "correction": "-8648127/20056448",
+              "k": 2,
+              "lower": "7/19",
+              "tail": "88651/156691",
+              "upper": "197433/340793"
+            },
+            {
+              "chernoff_upper": "17516169/20056448",
+              "correction": "-5848767/20056448",
+              "k": 3,
+              "lower": "260/1457",
+              "tail": "48961/156691",
+              "upper": "327339/1008299"
+            },
+            {
+              "chernoff_upper": "32810697/80225792",
+              "correction": "-3282687/20056448",
+              "k": 4,
+              "lower": "989/9731",
+              "tail": "25561/156691",
+              "upper": "1520451/8980291"
+            },
+            {
+              "chernoff_upper": "1051886940849/12920444027392",
+              "correction": "-1401867/20056448",
+              "k": 5,
+              "lower": "10726/156691",
+              "tail": "10726/156691",
+              "upper": "1893213/26804573"
+            }
+          ],
+          "cycle_difference": "-360",
+          "delta": "3",
+          "exp_A": "0",
+          "gamma": "0",
+          "pi": [
+            "14580/156691",
+            "53460/156691",
+            "39690/156691",
+            "23400/156691",
+            "14835/156691",
+            "10726/156691"
+          ],
+          "trees": [
+            "120",
+            "440",
+            "980/3",
+            "5200/27",
+            "9890/81",
+            "21452/243"
+          ]
+        },
+        {
+          "J": "0",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "0",
+              "k": 1,
+              "lower": "2/5",
+              "tail": "3454/7099",
+              "upper": "15247/30607"
+            },
+            {
+              "chernoff_upper": "3447927/7269376",
+              "correction": "0",
+              "k": 2,
+              "lower": "2/17",
+              "tail": "1024/7099",
+              "upper": "5007/30607"
+            },
+            {
+              "chernoff_upper": "23300541/181734400",
+              "correction": "0",
+              "k": 3,
+              "lower": "4/157",
+              "tail": "214/7099",
+              "upper": "3501/90541"
+            },
+            {
+              "chernoff_upper": "1297901/65424384",
+              "correction": "0",
+              "k": 4,
+              "lower": "2/473",
+              "tail": "34/7099",
+              "upper": "5589/809429"
+            },
+            {
+              "chernoff_upper": "2151560151/1170740274176",
+              "correction": "0",
+              "k": 5,
+              "lower": "4/7099",
+              "tail": "4/7099",
+              "upper": "2187/2423947"
+            }
+          ],
+          "cycle_difference": "0",
+          "delta": "4/3645",
+          "exp_A": "1",
+          "gamma": "1",
+          "pi": [
+            "3645/7099",
+            "2430/7099",
+            "810/7099",
+            "180/7099",
+            "30/7099",
+            "4/7099"
+          ],
+          "trees": [
+            "12100/81",
+            "24200/243",
+            "24200/729",
+            "48400/6561",
+            "24200/19683",
+            "9680/59049"
+          ]
+        },
+        {
+          "J": "972/2566987",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "960903/1642871680",
+              "k": 1,
+              "lower": "1808/4523",
+              "tail": "1247497/2566987",
+              "upper": "10325603/20751203"
+            },
+            {
+              "chernoff_upper": "772082361/1642871680",
+              "correction": "960903/1642871680",
+              "k": 2,
+              "lower": "1805/15374",
+              "tail": "368809/2566987",
+              "upper": "3382883/20751203"
+            },
+            {
+              "chernoff_upper": "1026790263/8214358400",
+              "correction": "649863/1642871680",
+              "k": 3,
+              "lower": "1796/70979",
+              "tail": "76399/2566987",
+              "upper": "783203/20461923"
+            },
+            {
+              "chernoff_upper": "386783181/20535896000",
+              "correction": "364743/1642871680",
+              "k": 4,
+              "lower": "3511/855259",
+              "tail": "11743/2566987",
+              "upper": "1222587/182928827"
+            },
+            {
+              "chernoff_upper": "457690933593/264586126935680",
+              "correction": "155763/1642871680",
+              "k": 5,
+              "lower": "1210/2566987",
+              "tail": "1210/2566987",
+              "upper": "442341/547808101"
+            }
+          ],
+          "cycle_difference": "32/243",
+          "delta": "4/3645",
+          "exp_A": "2",
+          "gamma": "2",
+          "pi": [
+            "1319490/2566987",
+            "878688/2566987",
+            "292410/2566987",
+            "64656/2566987",
+            "10533/2566987",
+            "1210/2566987"
+          ],
+          "trees": [
+            "14480/81",
+            "28928/243",
+            "28880/729",
+            "57472/6561",
+            "28088/19683",
+            "9680/59049"
+          ]
+        },
+        {
+          "J": "-1944/4300597",
+          "broken_cuts": [],
+          "cuts": [
+            {
+              "chernoff_upper": "1",
+              "correction": "-960903/1376191040",
+              "k": 1,
+              "lower": "6058/15133",
+              "tail": "2095372/4300597",
+              "upper": "138739297/278131297"
+            },
+            {
+              "chernoff_upper": "10558157139/22019056640",
+              "correction": "-960903/1376191040",
+              "k": 2,
+              "lower": "6070/51469",
+              "tail": "623278/4300597",
+              "upper": "45688417/278131297"
+            },
+            {
+              "chernoff_upper": "14537774781/110095283200",
+              "correction": "-649863/1376191040",
+              "k": 3,
+              "lower": "12212/475433",
+              "tail": "131608/4300597",
+              "upper": "10732897/274254177"
+            },
+            {
+              "chernoff_upper": "4168398497/198171509760",
+              "correction": "-364743/1376191040",
+              "k": 4,
+              "lower": "6268/1432567",
+              "tail": "3100/614371",
+              "upper": "17577513/2451794473"
+            },
+            {
+              "chernoff_upper": "634005660537/322381008266240",
+              "correction": "-155763/1376191040",
+              "k": 5,
+              "lower": "2896/4300597",
+              "tail": "2896/4300597",
+              "upper": "7455159/7342198199"
+            }
+          ],
+          "cycle_difference": "-32/243",
+          "delta": "8/3645",
+          "exp_A": "1/2",
+          "gamma": "1",
+          "pi": [
+            "2205225/4300597",
+            "1472094/4300597",
+            "491670/4300597",
+            "109908/4300597",
+            "18804/4300597",
+            "2896/4300597"
+          ],
+          "trees": [
+            "12100/81",
+            "24232/243",
+            "24280/729",
+            "48848/6561",
+            "25072/19683",
+            "11584/59049"
+          ]
+        }
+      ],
+      "scale": "3/4",
+      "weights": [
+        "1",
+        "2/3",
+        "2/9",
+        "4/81",
+        "2/243",
+        "4/3645"
+      ]
+    }
+  ],
+  "two_cycles": {
+    "chords": [
+      [
+        2,
+        0,
+        "2"
+      ],
+      [
+        1,
+        3,
+        "1"
+      ]
+    ],
+    "currents": [
+      "4/17",
+      "1/17",
+      "-3/17"
+    ],
+    "pi": [
+      "7/17",
+      "3/17",
+      "2/17",
+      "5/17"
+    ],
+    "trees": [
+      "7",
+      "3",
+      "2",
+      "5"
+    ],
+    "unit_path": true
+  }
+}
