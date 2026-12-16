@@ -1,0 +1,9 @@
+name = "wf_folded"
+version = "1.0.0"
+defaultTargets = ["WFFolded", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "WFFolded"
+
+[[lean_lib]]
+name = "VerifyAxioms"
